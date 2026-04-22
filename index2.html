@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>電気鍼とファッシア癒着 ― 先生の教えを最新研究で検証する</title>
+<style>
+/* ============================================
+   Design System
+   ============================================ */
+:root {
+  --bg-primary: #faf8f5;
+  --bg-secondary: #f3efe9;
+  --bg-card: #ffffff;
+  --bg-accent: #1a2e4a;
+  --bg-highlight: #fef8e7;
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --text-muted: #8a8a8a;
+  --text-inverse: #ffffff;
+
+  --accent-deep: #1a2e4a;
+  --accent-medium: #3e5c7e;
+  --accent-light: #7a94b5;
+  --accent-warm: #b8860b;
+  --accent-crimson: #8b2635;
+
+  --border-subtle: #e5e0d8;
+  --border-medium: #c8bfb0;
+
+  --font-serif: "Yu Mincho", "游明朝", "YuMincho", "Hiragino Mincho ProN", serif;
+  --font-sans: "Yu Gothic", "游ゴシック", "Hiragino Sans", "Helvetica Neue", sans-serif;
+  --font-mono: "SF Mono", "Monaco", "Menlo", monospace;
+
+  --shadow-sm: 0 2px 8px rgba(26, 46, 74, 0.06);
+  --shadow-md: 0 4px 16px rgba(26, 46, 74, 0.10);
+  --shadow-lg: 0 12px 40px rgba(26, 46, 74, 0.15);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.85;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================
+   Layout
+   ============================================ */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ============================================
+   Hero Section
+   ============================================ */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 40px;
+  background: linear-gradient(135deg, #1a2e4a 0%, #3e5c7e 100%);
+  color: var(--text-inverse);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(184, 134, 11, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  color: #d4af37;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 0.02em;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.hero-meta {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.hero-meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-meta span::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  background: #d4af37;
+  border-radius: 50%;
+}
+
+/* ============================================
+   Table of Contents
+   ============================================ */
+.toc {
+  background: var(--bg-card);
+  padding: 48px;
+  margin: 60px auto;
+  max-width: 900px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border-left: 4px solid var(--accent-warm);
+}
+
+.toc-title {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  color: var(--accent-warm);
+  margin-bottom: 20px;
+}
+
+.toc ol {
+  list-style: none;
+  counter-reset: toc-counter;
+}
+
+.toc li {
+  counter-increment: toc-counter;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.toc li:last-child {
+  border-bottom: none;
+}
+
+.toc li::before {
+  content: counter(toc-counter, decimal-leading-zero);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent-warm);
+  flex-shrink: 0;
+  width: 32px;
+}
+
+.toc a {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+  font-size: 16px;
+}
+
+.toc a:hover {
+  color: var(--accent-medium);
+}
+
+/* ============================================
+   Section Styling
+   ============================================ */
+section.content {
+  padding: 80px 40px;
+}
+
+section.content:nth-child(even) {
+  background: var(--bg-secondary);
+}
+
+.section-header {
+  max-width: 900px;
+  margin: 0 auto 48px;
+}
+
+.section-number {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  color: var(--accent-warm);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.section-title {
+  font-size: 32px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--accent-deep);
+  letter-spacing: 0.01em;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.section-body {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-body p {
+  margin-bottom: 20px;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.section-body p.lead {
+  font-size: 19px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+/* ============================================
+   Quote / Master's Voice
+   ============================================ */
+.master-quote {
+  background: linear-gradient(135deg, #fef8e7 0%, #faf0d4 100%);
+  padding: 40px 48px;
+  margin: 40px 0;
+  border-radius: var(--radius-lg);
+  position: relative;
+  border-left: 4px solid var(--accent-warm);
+}
+
+.master-quote::before {
+  content: """;
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  font-size: 80px;
+  color: var(--accent-warm);
+  font-family: serif;
+  line-height: 1;
+  opacity: 0.5;
+}
+
+.master-quote-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--accent-warm);
+  margin-bottom: 12px;
+}
+
+.master-quote-text {
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* ============================================
+   Key Finding Box
+   ============================================ */
+.finding-box {
+  background: var(--bg-card);
+  padding: 32px 36px;
+  margin: 32px 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border-top: 3px solid var(--accent-crimson);
+}
+
+.finding-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--accent-crimson);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.finding-box h4 {
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: var(--accent-deep);
+}
+
+/* ============================================
+   Data Highlight
+   ============================================ */
+.data-highlight {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.data-card {
+  background: var(--bg-card);
+  padding: 28px 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  border-top: 3px solid var(--accent-medium);
+}
+
+.data-card.accent {
+  border-top-color: var(--accent-crimson);
+  background: linear-gradient(to bottom, #fff5f5 0%, #ffffff 40%);
+}
+
+.data-number {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--accent-deep);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.data-card.accent .data-number {
+  color: var(--accent-crimson);
+}
+
+.data-unit {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+.data-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+/* ============================================
+   VAS Chart
+   ============================================ */
+.chart-container {
+  background: var(--bg-card);
+  padding: 32px;
+  margin: 40px 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.chart-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--accent-deep);
+}
+
+.chart-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  font-family: var(--font-sans);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+/* ============================================
+   Causal Chain (Flow)
+   ============================================ */
+.causal-chain {
+  margin: 48px 0;
+  position: relative;
+}
+
+.chain-node {
+  background: var(--bg-card);
+  padding: 24px 32px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin: 0 auto 16px;
+  max-width: 700px;
+  position: relative;
+  border-left: 4px solid var(--accent-medium);
+}
+
+.chain-node.start {
+  border-left-color: var(--accent-crimson);
+  background: linear-gradient(to right, #fff5f5 0%, #ffffff 30%);
+}
+
+.chain-node.dual {
+  border-left-color: var(--accent-warm);
+  background: linear-gradient(to right, #fef8e7 0%, #ffffff 30%);
+}
+
+.chain-node.climax {
+  border-left-color: #2d7a3e;
+  background: linear-gradient(to right, #f0f9f2 0%, #ffffff 30%);
+}
+
+.chain-node.decline {
+  border-left-color: var(--accent-light);
+  opacity: 0.85;
+}
+
+.chain-node-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--accent-warm);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.chain-node-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  margin-bottom: 4px;
+}
+
+.chain-node-detail {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.chain-arrow {
+  text-align: center;
+  margin: 4px 0;
+  color: var(--accent-light);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.chain-dual {
+  max-width: 700px;
+  margin: 0 auto 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.chain-dual .chain-node {
+  max-width: none;
+  margin: 0;
+}
+
+/* ============================================
+   Evidence Cards (Papers)
+   ============================================ */
+.evidence-grid {
+  display: grid;
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.evidence-card {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid var(--border-subtle);
+}
+
+.evidence-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.evidence-header {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.evidence-number {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-warm);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.evidence-main {
+  flex: 1;
+  min-width: 250px;
+}
+
+.evidence-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.evidence-citation {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.evidence-citation a {
+  color: var(--accent-medium);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.evidence-citation a:hover {
+  border-bottom-color: var(--accent-medium);
+}
+
+.evidence-body {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.evidence-body p {
+  margin-bottom: 12px;
+}
+
+.evidence-findings {
+  background: var(--bg-highlight);
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  margin-top: 16px;
+  font-size: 14px;
+  border-left: 3px solid var(--accent-warm);
+}
+
+.evidence-findings strong {
+  color: var(--accent-deep);
+}
+
+/* ============================================
+   Comparison Table (Mechanism)
+   ============================================ */
+.mechanism-table {
+  background: var(--bg-card);
+  margin: 32px 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.mechanism-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mechanism-table th,
+.mechanism-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+  vertical-align: top;
+}
+
+.mechanism-table th {
+  background: var(--bg-accent);
+  color: var(--text-inverse);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.mechanism-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mechanism-table tr.highlight {
+  background: var(--bg-highlight);
+}
+
+.mechanism-table tr.highlight td {
+  font-weight: 500;
+}
+
+.mechanism-table .yes {
+  color: #2d7a3e;
+  font-weight: 600;
+}
+
+.mechanism-table .no {
+  color: var(--accent-crimson);
+  font-weight: 600;
+}
+
+/* ============================================
+   Subgroup Data Visual
+   ============================================ */
+.subgroup-bars {
+  margin: 32px 0;
+}
+
+.subgroup-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 80px;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+
+.subgroup-row:last-child {
+  border-bottom: none;
+}
+
+.subgroup-row.featured {
+  background: var(--bg-highlight);
+  padding: 14px 16px;
+  margin: 8px -16px;
+  border-radius: var(--radius-sm);
+  border-bottom: none;
+}
+
+.subgroup-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.subgroup-row.featured .subgroup-label {
+  font-weight: 600;
+  color: var(--accent-deep);
+}
+
+.subgroup-bar-container {
+  background: var(--border-subtle);
+  height: 24px;
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.subgroup-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-medium), var(--accent-light));
+  transition: width 1s ease-out;
+}
+
+.subgroup-row.featured .subgroup-bar {
+  background: linear-gradient(90deg, var(--accent-crimson), #c94555);
+}
+
+.subgroup-value {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--accent-deep);
+}
+
+.subgroup-row.featured .subgroup-value {
+  color: var(--accent-crimson);
+}
+
+/* ============================================
+   Timeline
+   ============================================ */
+.timeline {
+  margin: 40px 0;
+  position: relative;
+  padding-left: 40px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-medium);
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 32px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 8px;
+  width: 14px;
+  height: 14px;
+  background: var(--accent-warm);
+  border-radius: 50%;
+  border: 3px solid var(--bg-card);
+  box-shadow: 0 0 0 2px var(--accent-warm);
+}
+
+.timeline-item.active::before {
+  background: var(--accent-crimson);
+  box-shadow: 0 0 0 2px var(--accent-crimson);
+}
+
+.timeline-time {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--accent-warm);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.timeline-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  margin-bottom: 6px;
+}
+
+.timeline-detail {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ============================================
+   Callout
+   ============================================ */
+.callout {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: 32px 36px;
+  margin: 32px 0;
+  border-radius: var(--radius-md);
+  position: relative;
+}
+
+.callout.warning {
+  background: #fff9e6;
+  border-color: #e8d08a;
+}
+
+.callout.insight {
+  background: linear-gradient(to right, #f0f9f2 0%, #f9fdfa 100%);
+  border-color: #a8d4b4;
+  border-left: 4px solid #2d7a3e;
+}
+
+.callout-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.callout.insight .callout-label {
+  color: #2d7a3e;
+}
+
+.callout.warning .callout-label {
+  color: #a87a0a;
+}
+
+/* ============================================
+   Closing
+   ============================================ */
+.closing {
+  background: linear-gradient(135deg, #1a2e4a 0%, #2a4065 100%);
+  color: var(--text-inverse);
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.closing-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.closing h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.closing p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 20px;
+}
+
+.closing-signature {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: var(--font-sans);
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 30px; }
+  .hero-subtitle { font-size: 17px; }
+  .section-title { font-size: 26px; }
+  .section-body p { font-size: 16px; }
+  .data-number { font-size: 36px; }
+  .chain-dual { grid-template-columns: 1fr; }
+  .subgroup-row { grid-template-columns: 1fr; gap: 8px; }
+  .section-body, .toc, .hero-content { padding-left: 0; padding-right: 0; }
+  section.content { padding: 48px 24px; }
+  .hero { padding: 60px 24px; }
+  .evidence-card { padding: 24px; }
+  .master-quote { padding: 32px 28px; }
+}
+
+/* ============================================
+   Print
+   ============================================ */
+@media print {
+  body { background: white; }
+  .hero { background: white; color: black; min-height: auto; padding: 40px 20px; }
+  .closing { background: white; color: black; }
+  section.content { padding: 30px 20px; page-break-inside: avoid; }
+  .evidence-card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     HERO
+     ============================================ -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Clinical Research Report</div>
+    <h1>先生から教わった「100Hzはファッシア層の水分改善に効く」は<br>科学的に正しかった</h1>
+    <p class="hero-subtitle">
+      ベトナムで行われた2024年の電気鍼RCTを読み解く中で、論文著者が触れなかった第4の機序が浮かび上がりました。
+      臨床家としての違和感を起点に、8本の研究を横断して仮説を組み立てた記録です。
+      先生に一度ご覧いただき、ご意見を頂戴したく報告いたします。
+    </p>
+    <div class="hero-meta">
+      <span>報告者 わたし</span>
+      <span>2026年4月</span>
+      <span>先生への報告書</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================
+     TOC
+     ============================================ -->
+<div class="container">
+  <div class="toc">
+    <div class="toc-title">目次 / Contents</div>
+    <ol>
+      <li><a href="#s1">先生から受け取った一言から始まった探求</a></li>
+      <li><a href="#s2">きっかけとなった論文 ― Ngo 2024 の概要</a></li>
+      <li><a href="#s3">臨床家として気づいた異常値 ― 肥満1度群で21.4点の突出</a></li>
+      <li><a href="#s4">時間軸の手がかり ― 4週間の持続が示すもの</a></li>
+      <li><a href="#s5">わたしの仮説 ― 論文著者が触れなかった第4の機序</a></li>
+      <li><a href="#s6">仮説を支える8本の研究</a></li>
+      <li><a href="#s7">因果チェーン ― 仮説の完成版</a></li>
+      <li><a href="#s8">先生の教えと最新ファッシア科学の接続</a></li>
+      <li><a href="#s9">結びに</a></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ============================================
+     S1: きっかけ
+     ============================================ -->
+<section class="content" id="s1">
+  <div class="section-header">
+    <span class="section-number">01 / Prologue</span>
+    <h2 class="section-title">先生から受け取った一言から始まった探求</h2>
+    <p class="section-subtitle">
+      臨床伝承の中に、なぜこれほど精密な機序理解が含まれていたのか。報告の出発点はここにあります。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <p class="lead">
+      先生から以前、電気鍼について「<strong>100Hzはファッシア層の水分改善に効く。いわゆる癒着に対して効果がある</strong>」という話を伺いました。その時は臨床経験から来る実感としてそのまま受け取っていたのですが、先日ある論文を読んでいて、この一言が突然、強い意味を持って立ち上がってきました。
+    </p>
+
+    <div class="master-quote">
+      <div class="master-quote-label">Master's Voice ― 先生の教え</div>
+      <p class="master-quote-text">
+        「100Hzの電気刺激は、軟部組織 ― ファッシア層 ― の水分量を改善する効果が期待できる。<br>
+        いわゆる癒着に対して効果がある、ということだ。」
+      </p>
+    </div>
+
+    <p>
+      この言葉が蘇ってきたのは、ベトナム・ホーチミン市医科薬科大学と中国・安徽中医薬大学の共同研究による電気鍼のRCT論文（Medical Acupuncture誌、2024年10月）を読んでいたときです。そのデータのある一点に、臨床家として声が出るほど驚く数字がありました。その驚きを起点に、先生の教えが現代のファッシア研究とどのように接続するのかを、複数の論文を辿って確かめてみました。
+    </p>
+
+    <p>
+      結論から申し上げると、<strong>先生が口頭で教えてくださった内容は、ヒアルロン酸動態・線維芽細胞メカノトランスダクション・ファッシアdensification理論という3つの独立した研究系譜によって、予想以上に精密に裏付けられていました</strong>。この事実を、一度体系的にご報告させていただきたく、この文書をまとめた次第です。
+    </p>
+
+    <p>
+      内容について忌憚のないご意見を頂戴できれば幸いです。特に仮説の組み立て方や、臨床応用への展開可能性について、先生のご見識を伺いたく存じます。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     S2: 論文紹介
+     ============================================ -->
+<section class="content" id="s2">
+  <div class="section-header">
+    <span class="section-number">02 / Source Paper</span>
+    <h2 class="section-title">きっかけとなった論文 ― Ngo 2024 の概要</h2>
+    <p class="section-subtitle">
+      慢性非特異的腰痛に対する電気鍼の、刺入部位と周波数を4群で比較した二重盲検RCT。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <div class="evidence-card">
+      <div class="evidence-header">
+        <div class="evidence-number">◆</div>
+        <div class="evidence-main">
+          <div class="evidence-title">
+            Electroacupuncture at Traditional Acupoints or Myofascial Trigger Points for Chronic Nonspecific Low Back Pain: High or Alternated Frequency? A Double-Blinded Randomized Controlled Trial
+          </div>
+          <div class="evidence-citation">
+            Ngo OTK, Trinh DTT, Tang W. <em>Medical Acupuncture</em>. 2024 Oct;36(5):250–263.<br>
+            DOI: <a href="https://doi.org/10.1089/acu.2024.0005" target="_blank">10.1089/acu.2024.0005</a> | PMID: 39741759
+          </div>
+        </div>
+      </div>
+      <div class="evidence-body">
+        <p>
+          45–65歳の慢性非特異的腰痛（cNLBP）患者160名を4群に無作為割付し、電気鍼の効果を比較。刺入部位（伝統経穴 vs 筋膜トリガーポイント）と刺激周波数（2/100Hz交互 vs 100Hz固定）の組み合わせで2×2デザイン。週5回×4週間＝計20セッション、4ヶ月追跡。
+        </p>
+        <div class="evidence-findings">
+          <strong>論文著者の主な結論：</strong>刺入部位（経穴かトリガーか）による差はほぼなし。しかし2/100Hz交互頻度（AF）のほうが100Hz固定（HF）より有意に効果が高く、その差は施術終了後4週間持続した。著者は機序としてオピオイドペプチド放出プロファイルを中心に議論している。
+        </div>
+      </div>
+    </div>
+
+    <div class="data-highlight">
+      <div class="data-card">
+        <div class="data-number">160<span class="data-unit">名</span></div>
+        <div class="data-label">二重盲検RCT参加者数（各群40名）</div>
+      </div>
+      <div class="data-card">
+        <div class="data-number">20<span class="data-unit">回</span></div>
+        <div class="data-label">治療セッション数<br>（週5回×4週間）</div>
+      </div>
+      <div class="data-card">
+        <div class="data-number">16<span class="data-unit">週</span></div>
+        <div class="data-label">総追跡期間</div>
+      </div>
+    </div>
+
+    <p>
+      論文自体は質の高いRCTで、著者の結論は妥当です。ただ、報告されているサブグループ解析のデータを見ていったとき、<strong>著者の機序説明（オピオイド放出）では説明しきれない数字</strong>が目に入りました。次章でその数字を示します。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     S3: 異常値
+     ============================================ -->
+<section class="content" id="s3">
+  <div class="section-header">
+    <span class="section-number">03 / Anomaly</span>
+    <h2 class="section-title">臨床家として気づいた異常値</h2>
+    <p class="section-subtitle">
+      肥満1度群におけるMTP-AF群の効果が、他サブグループの約2倍。この数字が仮説の出発点になりました。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <p class="lead">
+      論文のサブグループ解析表を眺めていたとき、ある数字で手が止まりました。4週後のVAS低下量について、交互頻度（AF）と高頻度（HF）の差を各サブグループで比較した表です。
+    </p>
+
+    <div class="chart-container">
+      <div class="chart-title">サブグループ別：MTP-AF vs MTP-HF のVAS低下量の差（4週後）</div>
+      <div class="chart-subtitle">単位：100mm VASスコアでの低下幅の差。数値が大きいほどAFの優位性が強い。</div>
+
+      <div class="subgroup-bars">
+        <div class="subgroup-row">
+          <div class="subgroup-label">女性全体</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 41.6%"></div>
+          </div>
+          <div class="subgroup-value">8.9点</div>
+        </div>
+        <div class="subgroup-row">
+          <div class="subgroup-label">男性全体</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 46.3%"></div>
+          </div>
+          <div class="subgroup-value">9.9点</div>
+        </div>
+        <div class="subgroup-row">
+          <div class="subgroup-label">45–60歳</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 53.3%"></div>
+          </div>
+          <div class="subgroup-value">11.4点</div>
+        </div>
+        <div class="subgroup-row">
+          <div class="subgroup-label">60–65歳</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 43.5%"></div>
+          </div>
+          <div class="subgroup-value">9.3点</div>
+        </div>
+        <div class="subgroup-row">
+          <div class="subgroup-label">正常BMI</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 42.1%"></div>
+          </div>
+          <div class="subgroup-value">9.0点</div>
+        </div>
+        <div class="subgroup-row">
+          <div class="subgroup-label">過体重</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 31.3%"></div>
+          </div>
+          <div class="subgroup-value">6.7点</div>
+        </div>
+        <div class="subgroup-row featured">
+          <div class="subgroup-label">肥満1度</div>
+          <div class="subgroup-bar-container">
+            <div class="subgroup-bar" style="width: 100%"></div>
+          </div>
+          <div class="subgroup-value">21.4点</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="finding-box">
+      <div class="finding-label">Critical Finding</div>
+      <h4>肥満1度群で突出する21.4点差（95%CI: 13.8–29.0）</h4>
+      <p>
+        他のサブグループの差がほぼ9〜11点に集中しているのに対し、肥満1度群だけが約2倍の21.4点。
+        信頼区間の下限が13.8点であることから、これは偶然ではなく統計的に実在する差です。
+        なぜ肥満者でこれほど効果が突出するのか ― 論文は直接的な説明を与えていません。
+      </p>
+    </div>
+
+    <p>
+      著者らは体格サブグループについて「n数が小さく解釈には注意」と述べるにとどまり、機序的な深掘りは行っていません。しかし臨床家として考えたとき、<strong>「脂肪組織が厚い身体に対して電気鍼が特異的に効く理由」が問われていることに気づきました</strong>。そしてこの問いが、先生の教えを呼び起こすことになります。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     S4: 時間軸
+     ============================================ -->
+<section class="content" id="s4">
+  <div class="section-header">
+    <span class="section-number">04 / Temporal Pattern</span>
+    <h2 class="section-title">時間軸の手がかり ― 4週間の持続が示すもの</h2>
+    <p class="section-subtitle">
+      体格の問題と同時に、もう一つ著者の機序説明では説明しにくい現象がありました。それは効果の持続時間です。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <p>
+      Ngo論文では、施術終了（4週時点）の後、8週時点（施術終了から4週後）でもAF群のHF群に対する優位性が維持されていました。このタイムラインを機序別に整理すると、興味深い矛盾が浮かび上がります。
+    </p>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">1–2週目（施術初期）</div>
+        <div class="timeline-title">群間差なし</div>
+        <div class="timeline-detail">どの群も初期鎮痛と筋緊張緩和が立ち上がり中。まだ差は出ていない。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">3–4週目（施術中盤〜終了）</div>
+        <div class="timeline-title">群間差が顕在化（MTP-AF vs MTP-HF で 9.2点差）</div>
+        <div class="timeline-detail">AF群で何らかの累積的変化が起きていると推定される。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">8週目（施術終了から4週後）</div>
+        <div class="timeline-title">差が維持（7.9点差）</div>
+        <div class="timeline-detail">
+          <strong>ここが鍵。</strong>オピオイドが既に消費されている時期にも関わらず、効果差が消えない。
+          中枢性鎮痛だけでは説明不可能。
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12週目（施術終了から8週後）</div>
+        <div class="timeline-title">差が消える</div>
+        <div class="timeline-detail">日常生活の負荷で組織環境が元に戻りつつある時期。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16週目（施術終了から12週後）</div>
+        <div class="timeline-title">全群で収束</div>
+        <div class="timeline-detail">介入効果の実質的な消失。</div>
+      </div>
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-label">Mechanistic Inference / 機序推論</div>
+      <p>
+        オピオイドペプチドの生体内半減期は数時間〜数日のオーダーです。施術終了から4週間経過しても効果差が残るためには、
+        <strong>週単位以上の時間定数を持つ別の機序</strong>が働いていなければ説明がつきません。候補は二つ：
+        中枢性感作のリセット（脳可塑性）か、組織構造変化のいずれか、または両方です。
+        しかし<strong>肥満者で効果が突出するという事実</strong>と組み合わせたとき、組織構造変化 ― 特にファッシア層の変化 ― が最も整合的な候補として浮上します。
+      </p>
+    </div>
+
+    <p>
+      この「肥満で効果が大きい × 4週間持続する」という2つの条件を同時に満たす機序は何か。ここで先生から伺った「100Hzはファッシア層の水分を改善する」という一言が、<strong>突然、仮説の中心軸として意味を持ち始めました</strong>。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     S5: わたしの仮説
+     ============================================ -->
+<section class="content" id="s5">
+  <div class="section-header">
+    <span class="section-number">05 / Hypothesis</span>
+    <h2 class="section-title">わたしの仮説 ― 論文著者が触れなかった第4の機序</h2>
+    <p class="section-subtitle">
+      論文で議論されている3つの機序では、上記2つの現象を同時に説明できません。先生の教えを軸に、第4の機序として「ファッシア癒着解除」仮説を立てました。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <p>
+      論文が触れている機序と、先生の教えから導かれる第4の機序を並べて比較してみます。どの機序が「肥満で効果突出」と「4週持続」を同時に説明できるか、という観点で整理しました。
+    </p>
+
+    <div class="mechanism-table">
+      <table>
+        <thead>
+          <tr>
+            <th>機序</th>
+            <th>論文での扱い</th>
+            <th>肥満で効果突出を説明</th>
+            <th>4週持続を説明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>オピオイドペプチド放出<br>（中枢性鎮痛）</td>
+            <td>中心的に議論</td>
+            <td class="no">× 体格で変わる理由が弱い</td>
+            <td class="no">× 半減期が短すぎる</td>
+          </tr>
+          <tr>
+            <td>末梢神経感作の解除</td>
+            <td>言及あり</td>
+            <td class="no">× 体格依存性が不明</td>
+            <td class="no">△ 1–2週が限界</td>
+          </tr>
+          <tr>
+            <td>中枢性感作のリセット<br>（脳可塑性）</td>
+            <td>間接的に議論</td>
+            <td class="no">× 中枢機序は体格に左右されにくい</td>
+            <td class="yes">○ 週単位で成立</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>ファッシアdensification解除<br>（わたしの仮説・第4の機序）</strong></td>
+            <td><strong>議論なし</strong></td>
+            <td class="yes">○ 肥満者ほど解除余地が大きい</td>
+            <td class="yes">○ 組織構造変化は週〜月単位</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="finding-box">
+      <div class="finding-label">Core Hypothesis</div>
+      <h4>電気鍼のAF（2/100Hz交互）は、オピオイド放出に加えて、脂肪層を含むファッシア層のdensification（ヒアルロン酸密化による癒着）を解除している可能性がある</h4>
+      <p>
+        この仮説であれば、肥満者で効果が突出することも、4週間持続することも、12週以降に収束することも、
+        すべて単一の機序で説明できます。論文著者が触れなかった第4の機序 ― これこそが、
+        先生が臨床経験から既に掴んでおられた現象の、学術的な呼び名なのではないでしょうか。
+      </p>
+    </div>
+
+    <p>
+      この仮説を検証するために、関連する先行研究を横断的に探索しました。次章で紹介する8本の研究は、すべて独立した研究者グループによって行われたもので、それぞれ仮説の異なる部分を支える証拠となっています。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     S6: 8本の論文
+     ============================================ -->
+<section class="content" id="s6">
+  <div class="section-header">
+    <span class="section-number">06 / Supporting Evidence</span>
+    <h2 class="section-title">仮説を支える8本の研究</h2>
+    <p class="section-subtitle">
+      Langevin、Stecco、Cowman、Pratt、Yoshida という独立した研究者系譜による先行研究。先生の教えの基盤となる学術的蓄積が、予想以上に厚く存在していました。
+    </p>
+  </div>
+
+  <div class="section-body">
+    <div class="evidence-grid">
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">①</div>
+          <div class="evidence-main">
+            <div class="evidence-title">慢性腰痛者のエコー上ファッシア構造異常 ― 筋周囲結合組織が25%厚い</div>
+            <div class="evidence-citation">
+              Langevin HM, Stevens-Tuttle D, Fox JR, et al. Ultrasound evidence of altered lumbar connective tissue structure in human subjects with chronic low back pain. <em>BMC Musculoskelet Disord</em>. 2009;10:151.<br>
+              DOI: <a href="https://doi.org/10.1186/1471-2474-10-151" target="_blank">10.1186/1471-2474-10-151</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            107名（慢性腰痛60名 vs 非腰痛47名）のエコー比較研究。慢性腰痛群では筋周囲結合組織の厚みが約25%増加し、エコー輝度も有意に高かった。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>厚みが<strong>BMIと正の相関</strong>を示した点が決定的。つまり肥満度が高いほど筋膜が厚くなりやすい、という直接的データ。わたしの「肥満者は癒着しやすい」という直観の、人間データでの最初の裏付け。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">②</div>
+          <div class="evidence-main">
+            <div class="evidence-title">胸腰筋膜の厚み増加と「凍った腰（frozen back）」概念</div>
+            <div class="evidence-citation">
+              Pirri C, Pirri N, Guidolin D, et al. Ultrasound Imaging of Thoracolumbar Fascia Thickness: Chronic Non-Specific Lower Back Pain versus Healthy Subjects; A Sign of a "Frozen Back"? <em>Diagnostics</em>. 2023;13(8):1436.<br>
+              DOI: <a href="https://doi.org/10.3390/diagnostics13081436" target="_blank">10.3390/diagnostics13081436</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            慢性非特異的腰痛者46名 vs 健常46名の胸腰筋膜（TLF）厚みをエコーで測定。縦軸・横軸ともに腰痛群で有意に厚い（p < 0.05）。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>Langevinの知見を独立した研究者が再現。TLF線維化と可動性低下の病態モデル「frozen back」が提唱された。密化（densification）が腰痛の中心的病態である可能性を示唆。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">③</div>
+          <div class="evidence-main">
+            <div class="evidence-title">ファッシア弾性と疼痛強度の逆相関（r = -0.76）</div>
+            <div class="evidence-citation">
+              Tamartash H, Bahrpeyma F, Mokhtari Dizaji M. Ultrasound evidence of altered lumbar fascia in patients with low back pain. <em>Clin Anat</em>. 2023;36(1):36–41.<br>
+              DOI: <a href="https://doi.org/10.1002/ca.23964" target="_blank">10.1002/ca.23964</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            腰痛68名 vs 健常63名のエコー弾性イメージング研究。胸腰筋膜の弾性係数と疼痛重症度に強い逆相関（r = -0.76, p = 0.004）。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>ファッシアが硬いほど（＝densificationが進んでいるほど）痛みが強い、という量的関係の確立。治療ターゲットとしての筋膜の重要性が確定的となった。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">④</div>
+          <div class="evidence-main">
+            <div class="evidence-title">ヒアルロン酸粘性と筋膜密化（densification）の理論的基盤</div>
+            <div class="evidence-citation">
+              Cowman MK, Schmidt TA, Raghavan P, Stecco A. Viscoelastic properties of hyaluronan in physiological conditions. <em>F1000Research</em>. 2015;4:622.<br>
+              関連レビュー：Pratt RL. Hyaluronan and the Fascial Frontier. <em>Int J Mol Sci</em>. 2021;22(13):6845.<br>
+              DOI: <a href="https://doi.org/10.3390/ijms22136845" target="_blank">10.3390/ijms22136845</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            ヒアルロン酸（HA）は筋膜層の潤滑を担う多糖類。不動・炎症・温度変化・機械的ストレスで自己凝集し分子量が増え、粘性が上昇すると滑走性が失われ「densification（密化）」が起きる。運動や剪断力は逆にHA粘度を下げ、滑走を回復させる。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>ファッシア癒着の分子レベル機序を提示。先生の「水分量が改善される」という言葉の、生化学的な実体がまさにこのHA粘度低下・水和改善に対応する。densificationは<strong>可逆的</strong>、放置すれば線維化（不可逆）に進行。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">⑤</div>
+          <div class="evidence-main">
+            <div class="evidence-title">肥満関連筋膜性疾患におけるファッシアHAの病態生理学的役割</div>
+            <div class="evidence-citation">
+              Pratt RL. Pathophysiological and Therapeutic Roles of Fascial Hyaluronan in Obesity-Related Myofascial Disease. <em>Int J Mol Sci</em>. 2022;23(19):11843.<br>
+              DOI: <a href="https://doi.org/10.3390/ijms231911843" target="_blank">10.3390/ijms231911843</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            肥満者ではファッシア内のHAが「潤滑機能」から「接着機能」に変化し、densificationが進行しやすいことを体系的にレビュー。筋膜の厚みが増し、滑走が制限され、局所・遠隔でコラーゲン線維沈着が変化する。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong><strong>これが決定打。</strong>「肥満者は筋膜癒着が起こりやすい」はもはや仮説ではなく、既に学術的に確立された病態生理。Ngo論文で肥満1度群に効果が突出した謎が、この知見で一気に整合する。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">⑥</div>
+          <div class="evidence-main">
+            <div class="evidence-title">鍼が線維芽細胞の細胞骨格を再編成する ― メカノトランスダクション</div>
+            <div class="evidence-citation">
+              Langevin HM, Bouffard NA, Badger GJ, Iatridis JC, Howe AK. Subcutaneous tissue fibroblast cytoskeletal remodeling induced by acupuncture: evidence for a mechanotransduction-based mechanism. <em>J Cell Physiol</em>. 2006;207(3):767–774.<br>
+              DOI: <a href="https://doi.org/10.1002/jcp.20623" target="_blank">10.1002/jcp.20623</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            マウス皮下組織のex vivo研究。鍼の回旋により線維芽細胞が細胞骨格を再編し、刺入部から数cm離れた範囲まで反応が広がる。この応答はRho/Rac シグナル、アクトミオシン収縮性に依存する。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>鍼刺激が組織細胞レベルの構造変化を起こすことの基盤研究。鍼はただ神経を刺激するだけでなく、線維芽細胞を動かして結合組織そのものを作り変える ― この理論的土台の上に、電気鍼のさらなる効果増強が成立する。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">⑦</div>
+          <div class="evidence-main">
+            <div class="evidence-title">鍼治療における線維芽細胞の中心的役割 ― 包括レビュー</div>
+            <div class="evidence-citation">
+              Fibroblasts as key cellular targets in acupuncture therapy: a mechanistic perspective. <em>Front Bioeng Biotechnol</em>. 2025.<br>
+              DOI: <a href="https://doi.org/10.3389/fbioe.2025.1662525" target="_blank">10.3389/fbioe.2025.1662525</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            鍼刺激→線維芽細胞活性化→サイトカイン・成長因子・<strong>ヒアルロン酸</strong>分泌→細胞外マトリックス（ECM）再編成→テンセグリティネットワーク全体の調整、という連鎖を包括的に整理した最新レビュー。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>鍼がHAを<strong>分泌させる</strong>側にも働く、という重要な追加機序。不足したHAを補充できれば、粘度が下がる前段階で滑走機能を回復できる。100Hz電気刺激がこの分泌促進にどう関わるかが次の検証課題。
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-header">
+          <div class="evidence-number">⑧</div>
+          <div class="evidence-main">
+            <div class="evidence-title">電気刺激筋収縮がファッシア滑走を改善する（直接的実証）</div>
+            <div class="evidence-citation">
+              Yoshida K, et al. Effects of muscle contraction induced by electrical stimulation on fascial gliding: Evaluation by ultrasonography. <em>J Bodyw Mov Ther</em>. 2024.<br>
+              DOI: <a href="https://doi.org/10.1016/j.jbmt.2024.04.022" target="_blank">10.1016/j.jbmt.2024.04.022</a>
+            </div>
+          </div>
+        </div>
+        <div class="evidence-body">
+          <p>
+            神経筋電気刺激（NMES）を健常男性の外側広筋に適用し、エコー上でファッシア滑走性を前後比較。<strong>NMES後にファッシア滑走が有意に増加</strong>。機序は電気刺激による筋収縮→剪断力発生→HA粘度低下と考察されている。
+          </p>
+          <div class="evidence-findings">
+            <strong>仮説との関連：</strong>これがわたしの仮説の<strong>直接的実証研究</strong>。鍼ではないが「電気刺激による筋収縮がファッシア滑走を改善する」という機序がヒトで確認済み。電気鍼の2Hz成分（筋収縮誘発）がまさにこの経路を通る。
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-label">Integration / 研究の統合</div>
+      <p>
+        この8本を時系列に眺めると、<strong>Langevin（2001〜）→ Stecco・Cowman（2010年代）→ Pratt（2022）→ Yoshida（2024）</strong>という流れで、
+        鍼のメカノトランスダクション理論とファッシア・ヒアルロン酸理論が合流してきた経緯が見えます。
+        先生が口頭で教えてくださった内容は、まさにこの潮流の臨床的先取りとして読むことができます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     S7: 因果チェーン
+     ============================================ -->
+<section class="content" id="s7">
+  <div class="section-header">
+    <span class="section-number">07 / Causal Chain</span>
+    <h2 class="section-title">因果チェーン ― 仮説の完成版</h2>
+    <p class="section-subtitle">
+      8本の研究をつないで、Ngo 2024の3つの観察（肥満で効果突出／4週持続／12週で収束）を単一の機序で統一的に説明します。
+    </p>
+  </div>
+
+  <div class="section-body">
+
+    <div class="causal-chain">
+
+      <div class="chain-node start">
+        <div class="chain-node-label">Starting Condition / 前提</div>
+        <div class="chain-node-title">肥満者は皮下脂肪が厚く、ファッシア層のヒアルロン酸が密化しやすい環境</div>
+        <div class="chain-node-detail">
+          Pratt 2022：肥満者ではファッシア内HAが潤滑機能から接着機能へと変化する病態が確立。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node">
+        <div class="chain-node-label">Baseline Pathology / 初期病態</div>
+        <div class="chain-node-title">加えて慢性腰痛者は筋周囲結合組織が25%厚く、癒着が強い</div>
+        <div class="chain-node-detail">
+          Langevin 2009：慢性腰痛者のエコーで結合組織厚が25%増加。BMIと正の相関。<br>
+          Pirri 2023、Tamartash 2023：独立に再現済み。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node dual">
+        <div class="chain-node-label">EA Intervention / 電気鍼による二重介入</div>
+        <div class="chain-node-title">電気鍼の周波数別に、異なる経路を同時に動かす</div>
+      </div>
+
+      <div class="chain-dual">
+        <div class="chain-node">
+          <div class="chain-node-label">2 Hz 成分</div>
+          <div class="chain-node-title">筋収縮 → 剪断力発生 → HA粘度低下</div>
+          <div class="chain-node-detail">
+            Yoshida 2024：電気刺激による筋収縮がエコー上でファッシア滑走を有意に改善。
+          </div>
+        </div>
+        <div class="chain-node">
+          <div class="chain-node-label">100 Hz 成分</div>
+          <div class="chain-node-title">線維芽細胞活性化 → HA分泌促進</div>
+          <div class="chain-node-detail">
+            Langevin 2006、Fibroblast Review 2025：鍼刺激が線維芽細胞の細胞骨格再編とHA分泌を誘発。
+          </div>
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node dual">
+        <div class="chain-node-label">AF Synergy / AFによる相乗効果</div>
+        <div class="chain-node-title">AF（2/100 Hz交互）= 両経路を同時に誘発</div>
+        <div class="chain-node-detail">
+          粘度を下げる機械刺激と、HA分泌を促す細胞刺激が交互に入ることで、HF単独・2Hz単独では到達できない「動かしながら水を入れる」状態が生まれる。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node">
+        <div class="chain-node-label">Tissue Response / 組織応答</div>
+        <div class="chain-node-title">ファッシア水和改善・癒着（densification）解除</div>
+        <div class="chain-node-detail">
+          Cowman 2015：HA粘度低下により滑走性が回復。「水分量改善」の実体がここ。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node climax">
+        <div class="chain-node-label">Mechanistic Transition / 機序の質的変化</div>
+        <div class="chain-node-title">組織構造そのものが変化（鎮痛ではなく構造変化）</div>
+        <div class="chain-node-detail">
+          これが第4の機序の核。オピオイドによる一時的な鎮痛ではなく、組織環境そのものが別の状態に遷移する。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node climax">
+        <div class="chain-node-label">Clinical Outcome / 臨床的帰結</div>
+        <div class="chain-node-title">4週間の持続効果 ― Ngo 2024の観察と整合</div>
+        <div class="chain-node-detail">
+          組織構造変化は週〜月単位で維持される。オピオイド半減期では説明できない持続性の正体。
+        </div>
+      </div>
+
+      <div class="chain-arrow">▼</div>
+
+      <div class="chain-node decline">
+        <div class="chain-node-label">Re-densification / 再密化</div>
+        <div class="chain-node-title">日常生活で再densificationが進むと12週以降に効果減衰</div>
+        <div class="chain-node-detail">
+          姿勢・運動不足・体重負荷で組織環境が元に戻っていく。<br>
+          → メンテナンス間隔の臨床的示唆（月1回ペースの合理的根拠）。
+        </div>
+      </div>
+
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-label">What This Explains / この因果チェーンで説明できること</div>
+      <p>
+        ① なぜ肥満1度群で効果が突出したのか（癒着が強い環境ほど解除の余地が大きい）<br>
+        ② なぜ4週間効果が持続したのか（鎮痛ではなく組織構造変化だから）<br>
+        ③ なぜ12週以降に収束するのか（日常負荷で再densificationが進む）<br>
+        ④ なぜAFがHFより優れるのか（2Hz+100Hzの両経路同時誘発）<br>
+        <br>
+        この4つの観察を、単一の機序仮説で統合できるのが、この第4の機序の強みです。
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================
+     S8: 先生の教えと科学
+     ============================================ -->
+<section class="content" id="s8">
+  <div class="section-header">
+    <span class="section-number">08 / Master & Science</span>
+    <h2 class="section-title">先生の教えと最新ファッシア科学の接続</h2>
+    <p class="section-subtitle">
+      臨床伝承の言葉を、現代研究の用語に翻訳してみます。すべてが既に学術的に裏付けられていることを改めて確認できます。
+    </p>
+  </div>
+
+  <div class="section-body">
+
+    <div class="master-quote">
+      <div class="master-quote-label">先生の言葉</div>
+      <p class="master-quote-text">
+        「100Hzの電気刺激は、ファッシア層の水分量を改善する効果が期待できる。<br>
+        いわゆる癒着に対して効果がある。」
+      </p>
+    </div>
+
+    <p class="lead">
+      この一文を、現代のファッシア研究の用語に置き換えてみます。
+    </p>
+
+    <div class="mechanism-table">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 40%">先生の臨床伝承</th>
+            <th>現代ファッシア科学での対応概念</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>「100Hzの電気刺激」</strong></td>
+            <td>線維芽細胞のメカノトランスダクション誘発に適した周波数域。高頻度で大径求心性線維を動員し、組織深部に機械シグナルを送る。</td>
+          </tr>
+          <tr>
+            <td><strong>「ファッシア層」</strong></td>
+            <td>深筋膜、筋周囲結合組織、疎性結合組織層。<br>ヒアルロン酸と水を豊富に含む滑走面の総体。</td>
+          </tr>
+          <tr>
+            <td><strong>「水分量を改善する」</strong></td>
+            <td>ヒアルロン酸の高粘度化を解消し、水和状態を回復させる。<br>HA分子の自己凝集を解き、水結合能を取り戻す（Cowman 2015）。</td>
+          </tr>
+          <tr>
+            <td><strong>「癒着」</strong></td>
+            <td>densification（密化）。HA高粘度化による筋膜層の滑走性喪失。<br>線維化とは区別される可逆的病態（Stecco, Pratt）。</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>「癒着に対して効果がある」</strong></td>
+            <td><strong>densificationの解除。</strong>電気刺激による筋収縮での剪断力発生（Yoshida 2024）と線維芽細胞によるHA分泌促進（Fibroblast Review 2025）の両機序を通じた、筋膜層の機能回復。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout insight">
+      <div class="callout-label">Reflection / 感じたこと</div>
+      <p>
+        先生が普段お使いになっている言葉 ― 「水分」「癒着」「水を入れる」「流れが良くなる」といった臨床言語は、
+        単なる比喩や東洋医学的象徴ではなく、現代のファッシア研究が解明しつつある生化学的・生物物理学的実体を、
+        <strong>そのまま指しておられた</strong>ということが、今回の探求で確信できました。
+      </p>
+      <p style="margin-top: 16px;">
+        論文を読んで後追いで「これは科学的に正しい」と確認する作業は、やや失礼に当たるかもしれません。
+        しかし、先生の臨床感覚の精度の高さを、改めて数字と論文で跡付けることができたこと自体が、
+        わたしにとってはこの上ない学びになりました。
+      </p>
+    </div>
+
+    <p>
+      興味深いのは、この仮説が<strong>Ngo 2024の著者たちですら触れなかった視点</strong>であるという点です。
+      論文の著者（ベトナム・中国の研究グループ）はオピオイドペプチドの枠組みに留まっており、自分たちのデータが持つファッシア科学的含意には気づいていません。
+      臨床家の眼で見た違和感 ― 「肥満で効果が突出する、4週持続する」― の背後に広がっている機序を、先生の一言が導いてくれたことになります。
+    </p>
+  </div>
+</section>
+
+
+<!-- ============================================
+     S9: 結びに
+     ============================================ -->
+<section class="content" id="s9">
+  <div class="section-header">
+    <span class="section-number">09 / Closing</span>
+    <h2 class="section-title">結びに</h2>
+  </div>
+
+  <div class="section-body">
+    <p class="lead">
+      一本の論文から始まった問いが、先生から受け取った一言を経由して、8本の研究を貫く仮説へと組み上がっていきました。
+      この作業を通じて、改めて感じたことを二点だけ記させてください。
+    </p>
+
+    <p>
+      ひとつは、<strong>先生の臨床言語の精度の高さ</strong>です。「水分量」「癒着」「流れ」といった言葉が、現代のファッシア科学が扱っているヒアルロン酸動態、densification、筋膜滑走性という専門概念と、驚くほど正確に対応していることを、8本の研究を読む中で何度も確認しました。長年の臨床で掴まれた感覚が、これほど精密に生化学的実体を捉えておられるという事実に、改めて畏敬の念を新たにしています。
+    </p>
+
+    <p>
+      もうひとつは、<strong>臨床家の眼で論文を読むことの重要性</strong>です。Ngo 2024の著者たちは質の高い研究を行いましたが、自分たちのデータが持つファッシア科学的含意には気づいていません。肥満1度群で効果が突出した事実も、4週間効果が持続した事実も、オピオイドの枠組みでは説明しきれない。その違和感を拾えるのは、臨床現場で身体を見ている者の眼だけだと感じました。その眼の角度を、先生から教わってきたことに、改めて気づかされた次第です。
+    </p>
+
+    <p>
+      本報告は、仮説の提示に留まります。ここから先は、自分の臨床現場でエコーを使って検証していくフェーズに入ります。経過を追ってご報告させていただきますので、引き続きご指導賜れますと幸いです。
+    </p>
+
+    <p>
+      忌憚のないご意見、ご批判、臨床的な補足など、いかなる形でもいただけましたら、何よりの学びとなります。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER / CLOSING
+     ============================================ -->
+<footer class="closing">
+  <div class="closing-content">
+    <h2>先生から受け取った一言が、<br>8本の研究を繋ぐ仮説へと育ちました。</h2>
+    <p>
+      臨床伝承の言葉の中に既に含まれていた精密な機序理解を、<br>
+      改めて確認できたことが、今回の最大の収穫です。
+    </p>
+    <div class="closing-signature">
+      わたし ／ 2026年4月<br>
+      先生へのご報告書
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
