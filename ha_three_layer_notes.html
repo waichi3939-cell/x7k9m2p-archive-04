@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ヒアルロン酸と鍼治療の3層学習ノート</title>
+<style>
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f4ef;
+  --bg-tertiary: #faf9f5;
+  --bg-card: #ffffff;
+  --bg-highlight: #fdf8e8;
+  --text-primary: #2c2c2a;
+  --text-secondary: #5f5e5a;
+  --text-tertiary: #888780;
+  --text-muted: #a5a3a0;
+  --border-subtle: rgba(0,0,0,0.1);
+  --border-medium: rgba(0,0,0,0.18);
+  --accent-teal: #0F6E56;
+  --accent-teal-bg: #E1F5EE;
+  --accent-teal-light: #9FE1CB;
+  --accent-purple: #534AB7;
+  --accent-purple-bg: #EEEDFE;
+  --accent-amber: #854F0B;
+  --accent-amber-bg: #FAEEDA;
+  --accent-red: #A32D2D;
+  --accent-red-bg: #FCEBEB;
+  --accent-blue: #185FA5;
+  --accent-blue-bg: #E6F1FB;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1a1a18;
+    --bg-secondary: #252521;
+    --bg-tertiary: #1f1f1d;
+    --bg-card: #252521;
+    --bg-highlight: #2e2a20;
+    --text-primary: #e8e6df;
+    --text-secondary: #b4b2a9;
+    --text-tertiary: #888780;
+    --text-muted: #6a6965;
+    --border-subtle: rgba(255,255,255,0.1);
+    --border-medium: rgba(255,255,255,0.18);
+    --accent-teal: #5DCAA5;
+    --accent-teal-bg: rgba(29,158,117,0.15);
+    --accent-teal-light: #0F6E56;
+    --accent-purple: #AFA9EC;
+    --accent-purple-bg: rgba(83,74,183,0.2);
+    --accent-amber: #EF9F27;
+    --accent-amber-bg: rgba(133,79,11,0.2);
+    --accent-red: #F09595;
+    --accent-red-bg: rgba(163,45,45,0.18);
+    --accent-blue: #85B7EB;
+    --accent-blue-bg: rgba(24,95,165,0.18);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+  font-size: 16px;
+}
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+header {
+  margin-bottom: 56px;
+  padding-bottom: 28px;
+  border-bottom: 0.5px solid var(--border-subtle);
+}
+h1 {
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+.subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+.meta {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin: 0;
+}
+nav.toc {
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 56px;
+}
+nav.toc h2 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 14px;
+  color: var(--text-primary);
+}
+nav.toc ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+nav.toc li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+nav.toc a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+nav.toc a:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+section {
+  margin-bottom: 64px;
+  scroll-margin-top: 20px;
+}
+h2.section-title {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  padding-top: 8px;
+  line-height: 1.4;
+}
+.section-lead {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin: 0 0 32px;
+  line-height: 1.7;
+}
+h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 36px 0 14px;
+  line-height: 1.5;
+}
+h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 28px 0 10px;
+  color: var(--text-primary);
+}
+p {
+  margin: 0 0 16px;
+  line-height: 1.8;
+}
+.lead {
+  font-size: 16px;
+  color: var(--text-primary);
+  margin: 0 0 24px;
+  line-height: 1.9;
+}
+ul, ol {
+  margin: 0 0 20px;
+  padding-left: 24px;
+}
+li {
+  margin-bottom: 8px;
+  line-height: 1.75;
+}
+strong {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.emphasis {
+  background: var(--bg-highlight);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.callout {
+  background: var(--bg-secondary);
+  border-left: 3px solid var(--accent-teal);
+  padding: 18px 22px;
+  margin: 24px 0;
+  border-radius: 0 8px 8px 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-teal);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.callout.purple {
+  border-left-color: var(--accent-purple);
+}
+.callout.purple .callout-label {
+  color: var(--accent-purple);
+}
+.callout.amber {
+  border-left-color: var(--accent-amber);
+}
+.callout.amber .callout-label {
+  color: var(--accent-amber);
+}
+.callout.red {
+  border-left-color: var(--accent-red);
+}
+.callout.red .callout-label {
+  color: var(--accent-red);
+}
+.callout.blue {
+  border-left-color: var(--accent-blue);
+}
+.callout.blue .callout-label {
+  color: var(--accent-blue);
+}
+.metaphor {
+  background: var(--bg-highlight);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 20px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+.metaphor-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-amber);
+  margin-bottom: 4px;
+}
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.compare-table th, .compare-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 0.5px solid var(--border-subtle);
+  line-height: 1.6;
+  vertical-align: top;
+}
+.compare-table th {
+  font-weight: 500;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  font-size: 13px;
+}
+.compare-table tr:last-child td {
+  border-bottom: none;
+}
+.compare-table .row-label {
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-size: 13px;
+  width: 20%;
+}
+figure {
+  margin: 28px 0;
+}
+.figure-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 24px;
+}
+figcaption {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: 14px;
+  line-height: 1.6;
+}
+svg { display: block; width: 100%; height: auto; }
+.summary-box {
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin: 32px 0;
+}
+.summary-box h4 {
+  margin-top: 0;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+.summary-box p:last-child { margin-bottom: 0; }
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .comparison-grid { grid-template-columns: 1fr; }
+}
+.comp-card {
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+}
+.comp-card.teal { background: var(--accent-teal-bg); border-color: var(--accent-teal); border-width: 0.5px; }
+.comp-card.red { background: var(--accent-red-bg); border-color: var(--accent-red); border-width: 0.5px; }
+.comp-card.purple { background: var(--accent-purple-bg); border-color: var(--accent-purple); border-width: 0.5px; }
+.comp-card.amber { background: var(--accent-amber-bg); border-color: var(--accent-amber); border-width: 0.5px; }
+.comp-card h4 {
+  margin-top: 0;
+  font-size: 15px;
+}
+.comp-card.teal h4 { color: var(--accent-teal); }
+.comp-card.red h4 { color: var(--accent-red); }
+.comp-card.purple h4 { color: var(--accent-purple); }
+.comp-card.amber h4 { color: var(--accent-amber); }
+.comp-card p, .comp-card ul { font-size: 14px; line-height: 1.7; }
+.comp-card p:last-child, .comp-card ul:last-child { margin-bottom: 0; }
+.key-line {
+  font-size: 17px;
+  font-weight: 500;
+  padding: 20px 24px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  margin: 28px 0;
+  text-align: center;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+.intervention-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin: 20px 0;
+}
+.intervention-card h4 {
+  margin-top: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+}
+.badge.a { background: var(--accent-teal); }
+.badge.b { background: var(--accent-amber); }
+.badge.c { background: var(--accent-purple); }
+.refs {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding-left: 20px;
+}
+.refs li { margin-bottom: 8px; line-height: 1.6; }
+footer {
+  margin-top: 80px;
+  padding-top: 28px;
+  border-top: 0.5px solid var(--border-subtle);
+  font-size: 12px;
+  color: var(--text-tertiary);
+  text-align: center;
+}
+footer p { margin: 4px 0; }
+
+@keyframes gentle-float {
+  0%,100% { transform: translate(0,0); }
+  50% { transform: translate(2px,-3px); }
+}
+@keyframes subtle-pulse {
+  0%,100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .anim-float { transform-origin: center; animation: gentle-float 4s ease-in-out infinite; }
+  .anim-pulse { animation: subtle-pulse 2.4s ease-in-out infinite; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<h1>ヒアルロン酸と鍼治療の3層学習ノート</h1>
+<p class="subtitle">分子レベルの理解から、臨床的な手技選択・HA注射との棲み分けまで、鍼灸師のための体系的知識</p>
+<p class="meta">学習ノート / 2026年4月</p>
+</header>
+
+<nav class="toc">
+<h2>目次</h2>
+<ol>
+<li><a href="#intro">はじめに — なぜこの3層で整理するのか</a></li>
+<li><a href="#layer1">層1:ヒアルロン酸分子そのものの挙動</a></li>
+<li><a href="#layer2">層2:ヒアルロン酸が「作られる」メカニズム(HAS酵素・fasciacyte)</a></li>
+<li><a href="#layer3">層3:鍼がこの系にどう介入するか</a></li>
+<li><a href="#comparison">HA注射と鍼治療の決定的違い</a></li>
+<li><a href="#framework">臨床に使える統合フレームワーク</a></li>
+<li><a href="#caveats">科学的誠実性のために — 確定と未確定の区別</a></li>
+<li><a href="#refs">主要参考文献</a></li>
+</ol>
+</nav>
+
+<section id="intro">
+<h2 class="section-title">はじめに — なぜこの3層で整理するのか</h2>
+<p class="section-lead">ヒアルロン酸(HA)について鍼灸師が知るべき知識は、実は3つの異なる層に分かれている。これを混ぜると、雑多な知識になって臨床判断に使えなくなる。層として分けて理解することで、「鍼が何をしているのか」が分子レベルで見えてくる。</p>
+
+<p class="lead">HAについての知識は、たとえば以下のような雑多な情報として出会うことが多い。「関節注射で使われている」「美容医療の注入材」「化粧品の保湿成分」「加齢で減る」「高分子と低分子がある」「fasciacyteという細胞が作っている」。</p>
+
+<p>これらを一つの袋に入れると、「HAは保湿にいい物質」という表層的な理解で止まる。臨床で患者に説明したり、自分の手技を科学的に根拠付けたりするには、もう一段深い整理が必要になる。</p>
+
+<p>本ノートでは、HAに関する知識を以下の3層に分けて整理する。</p>
+
+<ul>
+<li><strong>層1:HA分子そのものの挙動</strong> — 分子量で作用が反転する理由</li>
+<li><strong>層2:HAが「作られる」メカニズム</strong> — HAS酵素、fasciacyte(2018年発見の産生細胞)、細胞内で何が起きているか</li>
+<li><strong>層3:鍼がこの系にどう介入するか</strong> — 機械刺激から細胞応答へ</li>
+</ul>
+
+<p>層1で分子の物理的挙動を押さえ、層2で細胞の合成機構を理解すると、層3で鍼治療の機序がクリアに見える。そして最後に、<strong>HA注射と鍼治療が「まったく別のレイヤーで働いている」</strong>ことが腑に落ちる。これが本ノートのゴールだ。</p>
+</section>
+
+<section id="layer1">
+<h2 class="section-title">層1:ヒアルロン酸分子そのものの挙動</h2>
+<p class="section-lead">なぜ同じ物質なのに、分子量が違うだけで作用が反転するのか。ここが全ての土台になる。</p>
+
+<h3>HA分子の構造 — ただの長いヒモ</h3>
+
+<p>ヒアルロン酸の化学構造は、驚くほど単純だ。<strong>2種類の糖(N-アセチル-D-グルコサミンとD-グルクロン酸)が交互に連結したヒモ</strong>、それだけ。分岐もなく、修飾も少ない、ただの長い鎖。バクテリアからヒトまで、構造は完全に同じで、種差もない。</p>
+
+<p>このヒモの「長さ」だけで、機能がまったく変わる。分子量が違うと、事実上「違う物質」として振る舞う。ここが直感的には理解しづらい部分だが、物理的にイメージすれば納得できる。</p>
+
+<h3>長いヒモと短いヒモ — 挙動が真逆になる</h3>
+
+<div class="metaphor">
+<div class="metaphor-label">イメージ</div>
+<p style="margin-bottom:8px"><strong>HMW-HA(長いヒモ):</strong>水に入れると、絡まりながら広がって水を抱き込んだゼリー状になる。「Jell-O(ゼリー)のような」と文献で表現される所以。</p>
+<p style="margin-bottom:0"><strong>LMW-HA(短いヒモ):</strong>同じヒモをハサミで切り刻んだ状態。短い断片は絡まらず、ばらけて動き回る。水もあまり保持できない。</p>
+</div>
+
+<p>この「長さの違い」が、結合する受容体、生物学的応答、臨床的意味まですべてを反転させる。以下の図で左右対比で整理する。</p>
+
+<figure>
+<div class="figure-card">
+<svg viewBox="0 0 680 580" role="img" aria-labelledby="hahmw-lmw-title">
+<title id="hahmw-lmw-title">HMW-HA と LMW-HA の左右対比</title>
+
+<defs>
+<marker id="arr-contrast" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--text-secondary)" stroke-width="1.2"/></marker>
+<marker id="arr-reversible" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--accent-teal)" stroke-width="1.2"/></marker>
+</defs>
+
+<text x="170" y="30" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-teal)">高分子量ヒアルロン酸</text>
+<text x="170" y="48" text-anchor="middle" style="font-size:12px" fill="var(--accent-teal)">HMW-HA(>1,500 kDa)</text>
+
+<text x="510" y="30" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-red)">低分子量ヒアルロン酸</text>
+<text x="510" y="48" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">LMW-HA(<5 kDa〜数百kDa)</text>
+
+<line x1="340" y1="15" x2="340" y2="565" stroke="var(--text-tertiary)" stroke-width="0.5" stroke-dasharray="2 4" opacity="0.4"/>
+
+<rect x="40" y="65" width="260" height="130" rx="8" fill="var(--accent-teal-bg)" stroke="var(--accent-teal)" stroke-width="0.5" opacity="0.8"/>
+<text x="52" y="82" style="font-size:12px" fill="var(--accent-teal)">組織状態(層間が滑る)</text>
+
+<path class="anim-float" d="M60 110 Q 100 100 140 115 Q 180 125 220 112 Q 260 105 285 118" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.85"/>
+<path class="anim-float" style="animation-delay:.5s" d="M55 135 Q 95 145 135 130 Q 175 120 215 138 Q 255 148 290 135" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.7"/>
+<path class="anim-float" style="animation-delay:1s" d="M65 165 Q 105 155 145 170 Q 185 180 225 168 Q 265 160 285 175" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.8"/>
+
+<circle cx="80" cy="120" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+<circle cx="140" cy="140" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+<circle cx="210" cy="125" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+<circle cx="260" cy="160" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+<circle cx="100" cy="155" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+<circle cx="180" cy="165" r="2" fill="var(--accent-teal)" opacity="0.6"/>
+
+<text x="170" y="186" text-anchor="middle" style="font-size:12px" fill="var(--accent-teal)">長い鎖が水を抱え込む</text>
+
+<rect x="380" y="65" width="260" height="130" rx="8" fill="var(--accent-red-bg)" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.8"/>
+<text x="392" y="82" style="font-size:12px" fill="var(--accent-red)">組織状態(densification)</text>
+
+<g class="anim-float">
+<circle cx="420" cy="110" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="425" cy="115" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="430" cy="110" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+</g>
+<g class="anim-float" style="animation-delay:.3s">
+<circle cx="470" cy="140" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="475" cy="135" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="478" cy="145" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="468" cy="148" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+</g>
+<g class="anim-float" style="animation-delay:.6s">
+<circle cx="530" cy="115" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="535" cy="120" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="540" cy="115" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+</g>
+<g class="anim-float" style="animation-delay:.9s">
+<circle cx="580" cy="170" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="585" cy="165" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="590" cy="172" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="582" cy="178" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+</g>
+<g class="anim-float" style="animation-delay:1.2s">
+<circle cx="615" cy="135" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="620" cy="140" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+<circle cx="625" cy="135" r="5" fill="#E24B4A" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.7"/>
+</g>
+
+<text x="510" y="186" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">断片が自己凝集し水を閉じ込める</text>
+
+<text x="40" y="225" style="font-size:14px; font-weight:500" fill="var(--text-primary)">受容体との結合と生物学的応答</text>
+
+<rect x="40" y="240" width="260" height="150" rx="8" fill="var(--accent-purple-bg)" stroke="var(--accent-purple)" stroke-width="0.5"/>
+<text x="170" y="263" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-purple)">CD44受容体優位</text>
+<line x1="60" y1="275" x2="280" y2="275" stroke="var(--accent-purple)" stroke-width="0.5" opacity="0.4"/>
+
+<text x="60" y="294" style="font-size:12px" fill="var(--accent-purple)">・炎症性サイトカイン抑制</text>
+<text x="60" y="312" style="font-size:12px" fill="var(--accent-purple)">・マクロファージを抗炎症型へ</text>
+<text x="60" y="330" style="font-size:12px" fill="var(--accent-purple)">・TRPV1チャネル鎮静(鎮痛)</text>
+<text x="60" y="348" style="font-size:12px" fill="var(--accent-purple)">・ファッシア層間の滑走維持</text>
+<text x="60" y="366" style="font-size:12px" fill="var(--accent-purple)">・軟骨保護・粘弾性維持</text>
+<text x="60" y="384" style="font-size:12px" fill="var(--accent-purple)">・変形性膝関節症で標準治療化</text>
+
+<rect x="380" y="240" width="260" height="150" rx="8" fill="var(--accent-red-bg)" stroke="var(--accent-red)" stroke-width="0.5"/>
+<text x="510" y="263" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-red)">TLR4受容体優位</text>
+<line x1="400" y1="275" x2="620" y2="275" stroke="var(--accent-red)" stroke-width="0.5" opacity="0.4"/>
+
+<text x="400" y="294" style="font-size:12px" fill="var(--accent-red)">・炎症性サイトカイン誘導</text>
+<text x="400" y="312" style="font-size:12px" fill="var(--accent-red)">・マクロファージを炎症型へ</text>
+<text x="400" y="330" style="font-size:12px" fill="var(--accent-red)">・侵害受容器の閾値低下</text>
+<text x="400" y="348" style="font-size:12px" fill="var(--accent-red)">・densification(筋膜密集化)</text>
+<text x="400" y="366" style="font-size:12px" fill="var(--accent-red)">・滑走低下 → 動作制限・痛み</text>
+<text x="400" y="384" style="font-size:12px" fill="var(--accent-red)">・慢性筋膜性疼痛の物質的基盤</text>
+
+<text x="40" y="420" style="font-size:14px; font-weight:500" fill="var(--text-primary)">densificationの悪循環と介入点</text>
+
+<rect x="40" y="435" width="600" height="120" rx="8" fill="var(--bg-secondary)" stroke="var(--border-subtle)" stroke-width="0.5"/>
+
+<g class="anim-pulse">
+<rect x="60" y="455" width="120" height="50" rx="6" fill="var(--accent-amber-bg)" stroke="var(--accent-amber)" stroke-width="0.5"/>
+<text x="120" y="475" text-anchor="middle" style="font-size:12px" fill="var(--accent-amber)">過使用・不動・冷え</text>
+<text x="120" y="492" text-anchor="middle" style="font-size:12px" fill="var(--accent-amber)">pH低下・乳酸</text>
+</g>
+
+<line x1="180" y1="480" x2="210" y2="480" stroke="var(--text-secondary)" stroke-width="1" marker-end="url(#arr-contrast)"/>
+
+<rect x="210" y="455" width="120" height="50" rx="6" fill="var(--accent-red-bg)" stroke="var(--accent-red)" stroke-width="0.5"/>
+<text x="270" y="475" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">HA濃度上昇</text>
+<text x="270" y="492" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">自己凝集・粘度20%増</text>
+
+<line x1="330" y1="480" x2="360" y2="480" stroke="var(--text-secondary)" stroke-width="1" marker-end="url(#arr-contrast)"/>
+
+<rect x="360" y="455" width="120" height="50" rx="6" fill="var(--accent-red-bg)" stroke="var(--accent-red)" stroke-width="0.5"/>
+<text x="420" y="475" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">densification</text>
+<text x="420" y="492" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">層間滑走低下</text>
+
+<line x1="480" y1="480" x2="510" y2="480" stroke="var(--text-secondary)" stroke-width="1" marker-end="url(#arr-contrast)"/>
+
+<rect x="510" y="455" width="110" height="50" rx="6" fill="var(--accent-red-bg)" stroke="var(--accent-red)" stroke-width="0.5"/>
+<text x="565" y="475" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">侵害受容器感作</text>
+<text x="565" y="492" text-anchor="middle" style="font-size:12px" fill="var(--accent-red)">慢性肩こり・腰痛</text>
+
+<path d="M420 505 Q 420 525 390 530 L 230 530 Q 200 530 200 515" stroke="var(--accent-teal)" stroke-width="1.5" fill="none" marker-end="url(#arr-reversible)" stroke-dasharray="4 3"/>
+<text x="320" y="548" text-anchor="middle" style="font-size:12px" fill="var(--accent-teal)">鍼・徒手・熱・運動で可逆</text>
+</svg>
+</div>
+<figcaption>HA分子量問題の統合マップ。左(緑)は長い鎖が水を抱える健康状態、右(赤)は短い断片が自己凝集してdensificationを起こす病的状態。受容体反応も生物学的応答も真逆になる。下段のdensification悪循環は、慢性肩こり・腰痛の物質的基盤であり、鍼治療が「可逆化」のてこを入れる介入点になる。</figcaption>
+</figure>
+
+<h3>ここから読み取るべき3つのポイント</h3>
+
+<p><strong>1. 同じ物質なのに、長さが違うだけで挙動が真逆になる</strong></p>
+<p>HMW-HAは組織を「静かで滑らかな状態」に保ち、LMW-HAは「どこかが壊れている」というdanger signalとして働く。両者の役割は連続的ではなく、ある閾値を境にスイッチのように切り替わる。</p>
+
+<p><strong>2. LMW-HAは「生理的に存在する」ものではない</strong></p>
+<p>健康な組織にはHMW-HAしかほとんど存在しない。LMW-HAが発生するのは組織損傷・炎症・病的状態のいずれか。つまり、体がLMW-HAを検出するということは「どこかが壊れている」というアラートが鳴っている状態だ。進化的には、長いHAがバラバラに切れていること自体が「攻撃を受けている」という情報として使われている。</p>
+
+<p><strong>3. densificationは可逆的な状態</strong></p>
+<p>慢性肩こり・腰痛の物質的基盤は、LMW-HAの自己凝集によるdensification(筋膜密集化)である。これは組織学的変化を伴うfibrosis(線維化)とは異なり、<strong>温度・pH・機械刺激で解ける可逆的な状態</strong>。鍼・徒手・熱・運動が効果を出せる生理学的余地がここにある。</p>
+
+<div class="summary-box">
+<h4>層1のまとめ</h4>
+<p>HAは単純なヒモ状分子だが、長さで挙動が劇的に変わる。長い(HMW)と静かな恒常性シグナル、短い(LMW)と危険シグナルになる。生理的にはHMWが正常で、LMWの存在自体が「損傷または病的状態」を意味する。慢性肩こりの正体はLMW-HA凝集によるdensificationであり、これは可逆的。鍼はこの可逆化のてこを入れる治療として位置づけられる。</p>
+</div>
+</section>
+
+<section id="layer2">
+<h2 class="section-title">層2:ヒアルロン酸が「作られる」メカニズム</h2>
+<p class="section-lead">HAは誰が、どうやって、どこで作っているのか。ここが分かると、鍼が何をしているかが一気に見えてくる。</p>
+
+<h3>HAS酵素 — HA工場の3つのタイプ</h3>
+
+<p>HAを作る酵素は<strong>HAS1、HAS2、HAS3</strong>の3種類。ここで注目すべきは、この3つが<strong>それぞれ違う分子量のHAを作る</strong>という点だ。</p>
+
+<div class="callout purple">
+<div class="callout-label">ここが意外なポイント</div>
+<p>普通の酵素は、基質(材料)と産物がほぼ決まっている。でもHASは違う。<strong>酵素自体が「どの長さまで作るか」を決めている</strong>。同じ材料から、3種類の工場がそれぞれ違う長さのヒモを紡ぎ出している。</p>
+</div>
+
+<table class="compare-table">
+<thead>
+<tr>
+<th>酵素</th>
+<th>作るHAの主な分子量</th>
+<th>主要な発現細胞・状況</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HAS1</td>
+<td>中〜高分子量(可変幅大)</td>
+<td>発生・修復時、炎症応答</td>
+</tr>
+<tr>
+<td><strong>HAS2</strong></td>
+<td><strong>高分子量(>1,500 kDa)</strong></td>
+<td><strong>正常組織、恒常性維持、fasciacyte</strong></td>
+</tr>
+<tr>
+<td>HAS3</td>
+<td>低〜中分子量(比較的短い)</td>
+<td>増殖細胞、がん、胎児、高速ターンオーバー</td>
+</tr>
+</tbody>
+</table>
+
+<h3>HAS2 = 「健康な組織のサイン」</h3>
+
+<p>最も重要なのは<strong>HAS2</strong>。これが「正常で健康な組織が作っている、長くて大きいHA」の主力酵素だ。</p>
+
+<p>HAS2が活発に働いている組織は:</p>
+<ul>
+<li>滑らかで、水をたっぷり含んでいる</li>
+<li>炎症が抑制されている</li>
+<li>恒常性(ホメオスタシス)が保たれている</li>
+<li>「静かに、うまく機能している」状態</li>
+</ul>
+
+<p>逆にHAS2が落ちると:</p>
+<ul>
+<li>HAの産生が低下する</li>
+<li>組織が乾燥・硬化する</li>
+<li>滑走機能が低下する</li>
+<li>痛みや機能障害が出やすくなる</li>
+</ul>
+
+<div class="callout amber">
+<div class="callout-label">動物モデルでの実証</div>
+<p>2023年の化学療法誘発末梢神経障害(CIPN)ラット研究では、ビンクリスチン投与により前脛骨筋膜のHAS2 mRNAが有意にダウンレギュレートし、HAS2陽性のfasciacyteが減少、機械的離脱閾値が低下(痛みが出現)した。つまり <strong>fasciacyte減少 → HAS2低下 → HMW-HA減少 → ファッシア機能不全 → 痛み</strong> という因果ラインが示された。</p>
+</div>
+
+<h3>HAS3は何をしているか</h3>
+
+<p>HAS3は「短めのHAを急ピッチで作る」タイプ。活発になるのは:</p>
+<ul>
+<li><strong>がん細胞</strong>(転移・浸潤のため)</li>
+<li><strong>胎児発生期</strong>(細胞が動き回って組織を作る時期)</li>
+<li><strong>創傷治癒初期</strong>(細胞が移動・増殖する時期)</li>
+</ul>
+
+<p>つまり「細胞が動きたい、増えたい」ときのHAだ。短いから細胞間を通り抜けやすく、受容体シグナルで細胞活動を促進する。HAS3が作るHAは、元々比較的短いため、さらに分解されればLMW-HAとしてTLR4経路を活性化しうる。</p>
+
+<h3>HAS1は両義的</h3>
+
+<p>HAS1は状況次第で作る長さが変わる。炎症時に上昇することが多いため、「傷害応答型」と理解するのが実務的には近い。</p>
+
+<h3>HAはどこで、どうやって作られるか</h3>
+
+<p>ここは意外と知られていないが、決定的に重要なポイントだ。</p>
+
+<div class="callout blue">
+<div class="callout-label">他の糖鎖との違い</div>
+<p>コラーゲンなど他のほとんどのECM成分は、細胞内のゴルジ体で作られ、小胞に詰められて細胞外に分泌される。「工場で作って、段ボールに詰めて、出荷する」イメージだ。<strong>HAは違う。</strong>HAS酵素は細胞膜に埋め込まれており、細胞膜の内側から外側へ、糖を1個ずつ繋ぎながら、作ったそばからHAヒモを細胞外に「押し出す」。</p>
+</div>
+
+<figure>
+<div class="figure-card">
+<svg viewBox="0 0 680 320" role="img" aria-labelledby="has-title">
+<title id="has-title">HAS酵素による細胞膜での即時合成</title>
+
+<rect x="40" y="60" width="600" height="200" rx="8" fill="var(--bg-secondary)" stroke="var(--border-subtle)" stroke-width="0.5"/>
+
+<text x="52" y="82" style="font-size:12px; font-weight:500" fill="var(--text-primary)">細胞内(糖の供給源)</text>
+
+<circle cx="120" cy="120" r="4" fill="#7F77DD" opacity="0.7"/>
+<circle cx="150" cy="135" r="4" fill="#AFA9EC" opacity="0.7"/>
+<circle cx="180" cy="125" r="4" fill="#7F77DD" opacity="0.7"/>
+<circle cx="210" cy="140" r="4" fill="#AFA9EC" opacity="0.7"/>
+<circle cx="240" cy="128" r="4" fill="#7F77DD" opacity="0.7"/>
+<circle cx="270" cy="142" r="4" fill="#AFA9EC" opacity="0.7"/>
+<text x="340" y="135" text-anchor="middle" style="font-size:12px" fill="var(--text-secondary)">UDP-糖(材料)</text>
+
+<line x1="40" y1="180" x2="640" y2="180" stroke="var(--accent-teal)" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.5"/>
+<text x="52" y="196" style="font-size:11px" fill="var(--accent-teal)">細胞膜</text>
+
+<rect x="310" y="170" width="60" height="20" rx="4" fill="var(--accent-teal-bg)" stroke="var(--accent-teal)" stroke-width="0.8"/>
+<text x="340" y="184" text-anchor="middle" style="font-size:11px; font-weight:500" fill="var(--accent-teal)">HAS2</text>
+
+<text x="340" y="166" text-anchor="middle" style="font-size:10px" fill="var(--text-secondary)">(紡績機)</text>
+
+<text x="52" y="220" style="font-size:12px; font-weight:500" fill="var(--text-primary)">細胞外(押し出されたHAヒモ)</text>
+
+<path class="anim-float" d="M370 210 Q 420 215 460 225 Q 500 230 540 222 Q 580 215 610 228" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.85"/>
+<path class="anim-float" style="animation-delay:.5s" d="M370 235 Q 410 242 450 235 Q 490 228 530 240 Q 570 248 610 240" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.7"/>
+<path class="anim-float" style="animation-delay:1s" d="M370 250 Q 420 245 460 255 Q 500 260 540 250 Q 580 245 610 253" stroke="var(--accent-teal)" stroke-width="2" fill="none" opacity="0.6"/>
+
+<line x1="340" y1="160" x2="340" y2="150" stroke="var(--text-secondary)" stroke-width="1" marker-end="url(#arr1)"/>
+<line x1="340" y1="200" x2="340" y2="210" stroke="var(--accent-teal)" stroke-width="1" marker-end="url(#arr2)"/>
+
+<defs>
+<marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--text-secondary)" stroke-width="1.2"/></marker>
+<marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--accent-teal)" stroke-width="1.2"/></marker>
+</defs>
+</svg>
+</div>
+<figcaption>HAS酵素は細胞膜に埋め込まれた「紡績機」として機能する。細胞内から糖を取り込み、作ったそばからHAヒモを細胞外に押し出す。ゴルジ体を介さない即時合成・即時分泌システム。</figcaption>
+</figure>
+
+<p>この「細胞膜で直接紡ぐ」仕組みが、HAのいくつかの重要な特徴を生む。</p>
+
+<ol>
+<li><strong>長大化できる</strong>:ゴルジ体の小胞サイズに制約されないので、数百万Daの巨大分子が作れる</li>
+<li><strong>即時分泌</strong>:「作る=出す」が同時、在庫を持たない</li>
+<li><strong>機械刺激に応答しやすい</strong>:細胞膜にあるから、膜の張力変化を直接感じる</li>
+<li><strong>分子量が酵素によって決まる</strong>:作っている間に「いつ止めるか」を酵素が制御</li>
+</ol>
+
+<h3>どの細胞がHAを作っているか — fasciacyteの発見</h3>
+
+<p>「どうやって作られるか」の次に重要なのが、<strong>「誰が作っているのか」</strong>だ。ここ最近まで、HAの主要産生細胞は<strong>線維芽細胞</strong>だと考えられてきた。コラーゲンを作る細胞が、ついでにHAも作っている、というイメージだ。</p>
+
+<p>しかし2018年、Stecco研究室が<strong>深筋膜の層間に、HAを専門に作る別の細胞が存在する</strong>ことを報告した。<strong>fasciacyte(ファッシア細胞)</strong>と命名されたこの細胞の発見は、ファッシア研究とHA研究の接点に新しいパラダイムをもたらした。</p>
+
+<div class="callout purple">
+<div class="callout-label">fasciacyteの発見経緯</div>
+<p>2011年、Stecco研究室がHA研究をしていたときに、「予想と違う染まり方をする細胞」が見つかった。深筋膜と筋肉の界面に、小さな暗い円形の細胞が一列に並んでいて、周りにHAの泡(bubble)が見える。当初は線維芽細胞の変異型かと思われていたが、追跡調査で別種の細胞と判明。<strong>2018年に正式発表された、比較的新しい細胞タイプ</strong>である。</p>
+</div>
+
+<h4>fasciacyteの特徴(線維芽細胞との違い)</h4>
+
+<p><strong>形態的特徴:</strong></p>
+<ul>
+<li><strong>ずんぐり、より丸い形</strong>(線維芽細胞はスリムで紡錘形)</li>
+<li>中央に核、核周囲に細胞質が集中</li>
+<li>細胞突起が短く、長く伸びない</li>
+<li>Alcian Blueで濃く染まる(HAを豊富に含むため)</li>
+</ul>
+
+<p><strong>マーカーの違い:</strong></p>
+<ul>
+<li>Vimentin陽性(線維芽細胞と共通 = 間葉系由来)</li>
+<li>CD68陰性(マクロファージ系ではない)</li>
+<li><strong>HAS2(ヒアルロン酸合成酵素2)mRNAの強い発現</strong> = 最大の特徴</li>
+<li>S100A4陽性</li>
+</ul>
+
+<p><strong>存在場所:</strong></p>
+<ul>
+<li>深筋膜と筋肉(epimysium)の界面に、一列に並んで存在</li>
+<li>深筋膜の複数のサブ層(2〜3層)の間の疎性結合組織</li>
+<li>四肢・体幹の筋肉を覆う腱膜性筋膜(aponeurotic fascia)</li>
+</ul>
+
+<p>ここが重要なポイントだ。<strong>fasciacyteは「境界面」の細胞である。</strong>構造体の中ではなく、構造体同士が滑る「継ぎ目」にいる。つまり存在場所自体が「滑走を担当する細胞」だと示唆している。</p>
+
+<h4>線維芽細胞とfasciacyteの役割分担</h4>
+
+<p>2つの細胞は、明確に役割が分かれている。</p>
+
+<table class="compare-table">
+<thead>
+<tr>
+<th></th>
+<th>線維芽細胞</th>
+<th>fasciacyte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">担当</td>
+<td>構造(structure)</td>
+<td>滑走(glide)</td>
+</tr>
+<tr>
+<td class="row-label">主な産生物</td>
+<td>コラーゲン、エラスチン</td>
+<td><strong>ヒアルロン酸</strong></td>
+</tr>
+<tr>
+<td class="row-label">刺激への反応</td>
+<td>張力・ストレッチ(load, stretch)</td>
+<td><strong>剪断(shear)</strong></td>
+</tr>
+<tr>
+<td class="row-label">位置</td>
+<td>緻密結合組織内</td>
+<td>疎性結合組織の境界面</td>
+</tr>
+<tr>
+<td class="row-label">役割</td>
+<td>張力伝達</td>
+<td>潤滑</td>
+</tr>
+</tbody>
+</table>
+
+<div class="callout purple">
+<div class="callout-label">鍼灸師にとって決定的に重要な情報</div>
+<p>Stecco自身が述べている通り、<strong>線維芽細胞は張力で活性化し、fasciacyteは剪断で活性化する</strong>。両者はある意味で拮抗する細胞として働いている。</p>
+<p style="margin-bottom:0">つまり、鍼の手技によって、どちらの細胞を狙うかが変わる。「強く引っ張る、深く刺す、持続的に捻る」(張力優位)なら線維芽細胞が主に反応し、「浅く、軽く、滑らせる、振動させる」(剪断優位)ならfasciacyteが主に反応する。これは古典的な補法・瀉法の区別と、構造的に対応している可能性がある。</p>
+</div>
+
+<h4>動物モデルでの実証(2023年CIPN研究)</h4>
+
+<p>fasciacyteの機能的重要性を裏付ける動物実験がある。</p>
+
+<p>ビンクリスチン(抗がん剤)を投与されたラットの前脛骨筋膜を調べた2023年の研究では、<strong>HAS2 mRNAが有意に減少し、HAS2陽性のfasciacyteが減少し、同時に機械的離脱閾値が低下(痛みが出現)した</strong>ことが示された。</p>
+
+<p>つまり以下の因果ラインが動物モデルで確認された:</p>
+
+<div class="key-line" style="font-size:15px">
+fasciacyteが減る → HAS2が減る → HMW-HAが減る<br>
+→ ファッシアが機能しなくなる → 痛みが出る
+</div>
+
+<p>これは、慢性的な組織ストレス(抗がん剤も、不動や過使用も、ある意味で組織ストレスの一種)がファッシアの機能不全を引き起こすメカニズムを示唆している。<strong>fasciacyteの健全性が、組織の健全性に直結している</strong>ということだ。</p>
+
+<h3>HASの活性を制御する要因</h3>
+
+<p>HASは「どこまで長く作るか」を自分で決めるが、その制御は以下の要因に影響される。</p>
+
+<ul>
+<li>酵素自体の構造(種類=HAS1/2/3)</li>
+<li>基質の供給量(糖が足りないと短くなる)</li>
+<li>細胞のエネルギー状態(ATP、UDP-糖の量)</li>
+<li><strong>機械的ストレス(細胞膜の張力・剪断)</strong></li>
+<li>細胞内シグナル(Ca²⁺、各種キナーゼ)</li>
+<li>酸化ストレス(活性酸素があると短くなる)</li>
+</ul>
+
+<p>特に注目すべきは<strong>機械的ストレス</strong>の項目だ。ここが次の層3で扱う「鍼がHA動態に介入するメカニズム」の入口になる。</p>
+
+<h3>加齢で起きていること(美容鍼の標的)</h3>
+
+<p>加齢皮膚の真皮で起きているのは、次のような連鎖だ。</p>
+
+<ul>
+<li>HAS2発現の低下(合成能力の低下)</li>
+<li>ヒアルロニダーゼ活性の相対的上昇(分解が追いつく)</li>
+<li>結果として<strong>HMW-HAの減少、LMW-HA/HA断片の蓄積</strong></li>
+<li>真皮の水分保持能力低下、弾力低下、慢性低レベル炎症</li>
+</ul>
+
+<p>30歳頃から徐々に始まり、75歳で19歳の25%程度まで減る。これは分子レベルの合成・分解バランスの崩壊の総和だ。</p>
+
+<div class="key-line">
+加齢真皮は「HAS2が弱って、古いLMW-HAが溜まっている」状態
+</div>
+
+<div class="summary-box">
+<h4>層2のまとめ</h4>
+<p>HAは3種類のHAS酵素(特にHAS2)が細胞膜で即時合成する。HAS2がHMW-HAの主力酵素で、健康な組織の指標。ファッシアでは<strong>fasciacyte(2018年発見の新しい細胞)がHAS2を強発現し、HAの主要産生細胞として働いている</strong>。線維芽細胞(構造担当・張力応答)とfasciacyte(滑走担当・剪断応答)は役割分担している。HAS活性は機械刺激で変動し、加齢や損傷ではHAS2が低下してfasciacyteも減少する。これが美容鍼や鍼治療が介入したい標的状態だ。</p>
+</div>
+</section>
+
+<section id="layer3">
+<h2 class="section-title">層3:鍼がこの系にどう介入するか</h2>
+<p class="section-lead">鍼が狙える「てこの支点」は3つある。この3つの比率を手技で変えることが、臨床判断の本質になる。</p>
+
+<h3>鍼が介入できる3つのポイント</h3>
+
+<p>層1と層2で見たHAサイクルの中に、鍼が介入できる「てこの支点」が3つ存在する。</p>
+
+<figure>
+<div class="figure-card">
+<svg viewBox="0 0 680 360" role="img">
+<title>鍼が介入する3つのポイント</title>
+
+<circle cx="340" cy="180" r="28" fill="var(--bg-primary)" stroke="var(--text-secondary)" stroke-width="1"/>
+<text x="340" y="178" text-anchor="middle" style="font-size:12px; font-weight:500" fill="var(--text-primary)">鍼刺激</text>
+<text x="340" y="192" text-anchor="middle" style="font-size:10px" fill="var(--text-secondary)">(機械)</text>
+
+<line x1="316" y1="170" x2="188" y2="100" stroke="var(--accent-teal)" stroke-width="1.5" marker-end="url(#arr-a)"/>
+<rect x="60" y="60" width="240" height="80" rx="8" fill="var(--accent-teal-bg)" stroke="var(--accent-teal)" stroke-width="0.5"/>
+<text x="180" y="84" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-teal)">(A) HAS2活性化</text>
+<text x="180" y="104" text-anchor="middle" style="font-size:12px" fill="var(--accent-teal)">新しいHMW-HAを</text>
+<text x="180" y="122" text-anchor="middle" style="font-size:12px" fill="var(--accent-teal)">作らせる</text>
+
+<line x1="368" y1="180" x2="448" y2="180" stroke="var(--accent-amber)" stroke-width="1.5" marker-end="url(#arr-b)"/>
+<rect x="460" y="140" width="180" height="80" rx="8" fill="var(--accent-amber-bg)" stroke="var(--accent-amber)" stroke-width="0.5"/>
+<text x="550" y="164" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-amber)">(B) LMW-HA分散</text>
+<text x="550" y="184" text-anchor="middle" style="font-size:12px" fill="var(--accent-amber)">古い凝集を</text>
+<text x="550" y="202" text-anchor="middle" style="font-size:12px" fill="var(--accent-amber)">物理的に解く</text>
+
+<line x1="316" y1="190" x2="188" y2="260" stroke="var(--accent-purple)" stroke-width="1.5" marker-end="url(#arr-c)"/>
+<rect x="60" y="240" width="240" height="80" rx="8" fill="var(--accent-purple-bg)" stroke="var(--accent-purple)" stroke-width="0.5"/>
+<text x="180" y="264" text-anchor="middle" style="font-size:14px; font-weight:500" fill="var(--accent-purple)">(C) 線維芽細胞活性化</text>
+<text x="180" y="284" text-anchor="middle" style="font-size:12px" fill="var(--accent-purple)">コラーゲン・エラスチン</text>
+<text x="180" y="302" text-anchor="middle" style="font-size:12px" fill="var(--accent-purple)">ECM全体を作り直す</text>
+
+<defs>
+<marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--accent-teal)" stroke-width="1.5"/></marker>
+<marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--accent-amber)" stroke-width="1.5"/></marker>
+<marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--accent-purple)" stroke-width="1.5"/></marker>
+</defs>
+</svg>
+</div>
+<figcaption>鍼治療は(A)(B)(C)の3つの介入を同時に、かつ部位や手技で比率を変えながら行っている。この3つの同時作用が、徒手療法やカッピングに対する鍼の独自性になる。</figcaption>
+</figure>
+
+<div class="intervention-card">
+<h4><span class="badge a">A</span>HAS2活性化 — 新しいHMW-HAを作らせる</h4>
+
+<p>これが鍼治療の最もポジティブな介入。新鮮で長いHAを「作らせる」方向だ。</p>
+
+<p><strong>細胞レベルのメカニズム:</strong>鍼の機械刺激が細胞膜を物理的に変形させる。HAS2酵素が「今、機械ストレスがかかった」と検知し、酵素活性が上がる。結果としてHMW-HA産生が増加する。</p>
+
+<p>反応する細胞は主に2種類:</p>
+<ul>
+<li><strong>fasciacyte(剪断刺激に応答)</strong>:深筋膜の層間に存在する、HA産生専門の細胞。鍼の「ねじる」「滑らせる」動きで活性化する。HAS2を強発現している。</li>
+<li><strong>真皮の線維芽細胞の一部(張力・微細損傷に応答)</strong>:HAS2も発現する。鍼の刺入・抜去・留鍼で活性化する。HMW-HAとコラーゲンを両方作る。</li>
+</ul>
+
+<p><strong>ここが美容鍼の主戦場である。</strong>加齢でHAS2が弱っている真皮に、機械刺激で「もう一度頑張って作れ」と指示を出している。臨床的に観察される効果(ハリ、弾力、保水感の向上)は、HAS2再活性化 → 新鮮なHMW-HA産生 → CD44経由の恒常性維持シグナル → 真皮の物性改善、という流れで説明できる。</p>
+
+<div class="callout">
+<div class="callout-label">用量反応の非単調性</div>
+<p>Langevin 2006の研究で、鍼の捻転は2回転でピーク、それ以上は効果が減少することが示された。これもHAS2活性化の視点で解釈できる。<strong>適度な機械刺激はHAS2を活性化してHMW-HA増加につながるが、過剰な刺激は細胞ダメージ・炎症応答を引き起こし、HAS3やヒアルロニダーゼ活性化に切り替わってLMW-HA増加・TLR4経由の炎症シグナルを生む。</strong>「強ければ効く」ではなく、「適切な強度で(A)が起こり、強すぎると(A)が壊れて炎症に切り替わる」。これは美容鍼現場で「刺激を強くしすぎると逆にくすむ、赤みが残る」という臨床経験の分子的説明になる。</p>
+</div>
+</div>
+
+<div class="intervention-card">
+<h4><span class="badge b">B</span>既存の凝集LMW-HAを分散させる</h4>
+
+<p>層1の図で示した <a href="#layer1" style="color:var(--accent-amber)">densification悪循環</a> への介入がこれにあたる。加齢や不動で溜まった「古くて短いHAが絡まった塊」を物理的にほぐす方向だ。慢性肩こりは、ほぼこのdensification優位の病態と考えられる。</p>
+
+<p><strong>鍼が介入する3つの方法:</strong></p>
+<ol>
+<li><strong>機械的せん断</strong>:針が直接通って、凝集構造を物理的に切り崩す</li>
+<li><strong>局所温度上昇</strong>:得気反応で血流増加 → 温度上昇 → HA凝集が溶ける(40℃超で三次元構造が壊れることがCowman 2015で測定されている)</li>
+<li><strong>局所pH変化</strong>:炎症応答でpHが変動 → HAの粘度が変わる → 凝集が解ける</li>
+</ol>
+
+<p><strong>結果として起こること:</strong>凝集していたLMW-HA断片が分散し、水を抱えられる余地が再生、ファッシア層間の滑走が回復する。侵害受容器への機械ストレスが減少して痛みが改善し、分散したLMW-HA断片はリンパ・血流でクリアランスされる。</p>
+
+<p><strong>慢性肩こり改善の主機序は、おそらくこの(B)である。</strong>不動・冷え・過使用でできたdensificationを、鍼が物理的に解きほぐしている。層1の図下段の「鍼・徒手・熱・運動で可逆」の緑の矢印が、まさにこの介入を示している。</p>
+</div>
+
+<div class="intervention-card">
+<h4><span class="badge c">C</span>線維芽細胞を活性化 — ECM全体のリモデリング</h4>
+
+<p>これはLangevin 2006の主戦場。コラーゲン・エラスチン・フィブロネクチンなど、ECM全体を作り直す方向だ。</p>
+
+<p><strong>メカニズム:</strong>鍼の捻転 → コラーゲン繊維が針に巻きつく → 張力が周囲数cm〜10cm以上に波及 → 線維芽細胞が張力を感知 → 細胞骨格再編成(30分以内)→ YAP/TAZ核移行 → 遺伝子転写 → コラーゲン・ECM成分の合成。</p>
+
+<p>線維芽細胞もHAS2/HAS1を発現するので、副次的にHA産生にも関与する。ただし線維芽細胞のメインの仕事は<strong>張力伝達システムとしてのコラーゲン・エラスチン</strong>。HA産生の主役はfasciacyteの領分だ。</p>
+
+<p><strong>美容鍼での意味:</strong>真皮の線維芽細胞を活性化すると、コラーゲンI型・III型、エラスチン、HAが全部バランスよく増える。これが「肌質全体の底上げ」につながる。「シワが消える」というより、「肌の構造が作り直される」という表現が正確だ。即効性はないが、数週間〜数ヶ月の施術で真皮の物性が変わってくる。</p>
+</div>
+
+<h3>手技で(A)(B)(C)の比率を変えられる</h3>
+
+<p>ここが鍼灸師として一番面白い、かつ実用的なポイントだ。<strong>なぜその手技を使うのかを、分子レベルで説明できるフレームワーク</strong>として使える。</p>
+
+<table class="compare-table">
+<thead>
+<tr>
+<th>手技</th>
+<th>主な介入</th>
+<th>適応</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>浅刺・小刻み刺激</strong></td>
+<td>(A)優位:fasciacyteの剪断応答、HAS2活性化、新鮮HMW-HA産生</td>
+<td>美容鍼、肌質改善、浅層ファッシアの潤滑回復</td>
+</tr>
+<tr>
+<td><strong>深刺・持続捻転</strong></td>
+<td>(C)優位:線維芽細胞の張力応答、コラーゲンリモデリング</td>
+<td>深部筋膜の構造改善、慢性的な姿勢問題</td>
+</tr>
+<tr>
+<td><strong>深刺・留鍼</strong></td>
+<td>(B)(C)複合:局所温度上昇+機械刺激の時間積分、densification分散+コラーゲン再編成</td>
+<td>慢性肩こり、古い筋膜癒着</td>
+</tr>
+<tr>
+<td><strong>カッピング・滑らせ刺激</strong></td>
+<td>(B)優位:広範囲の機械的せん断、表層densification分散</td>
+<td>広範な可動性改善</td>
+</tr>
+</tbody>
+</table>
+
+<div class="summary-box">
+<h4>層3のまとめ</h4>
+<p>鍼は(A)HAS2活性化、(B)LMW-HA凝集分散、(C)線維芽細胞活性化の3つに同時介入する。手技の種類でこの比率が変わる。徒手療法やカッピングがそれぞれ1〜2の組み合わせなのに対し、鍼は3つを同時に狭い局所に集中させられる。これが鍼の独自性の科学的根拠だ。</p>
+</div>
+</section>
+
+<section id="comparison">
+<h2 class="section-title">HA注射と鍼治療の決定的違い</h2>
+<p class="section-lead">層1〜3を理解すると、「HA注射と美容鍼は別のレイヤーで働いている」ことが腑に落ちる。ここが本ノートの到達点になる。</p>
+
+<p>HAに関する知識で最も混乱しやすいのが、「HA注射」と「鍼による内因性HA刺激」の関係だ。同じHAを扱っているように見えるので、「同じ物質を違う方法で増やしているだけ」と誤解されやすい。しかし実際はまったく違うレイヤーで働いている。</p>
+
+<table class="compare-table">
+<thead>
+<tr>
+<th style="width:18%"></th>
+<th>外部注入HA(製剤)</th>
+<th>内因性HA(自家産生)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">由来</td>
+<td>鶏冠・微生物発酵、架橋加工済み</td>
+<td>体内のHAS酵素による合成、非架橋</td>
+</tr>
+<tr>
+<td class="row-label">分子量</td>
+<td>固定(製剤仕様で決まる)</td>
+<td>動的変化(合成・分解の平衡で随時変動)</td>
+</tr>
+<tr>
+<td class="row-label">場所</td>
+<td>注入部位に局所滞留</td>
+<td>細胞周囲・ECM全体に分布</td>
+</tr>
+<tr>
+<td class="row-label">半減期</td>
+<td>6〜24ヶ月(架橋度による)</td>
+<td>数分〜数日</td>
+</tr>
+<tr>
+<td class="row-label">受容体反応</td>
+<td>製剤仕様依存</td>
+<td>分子量動態で随時変化</td>
+</tr>
+<tr>
+<td class="row-label">細胞との関係</td>
+<td>細胞活動と独立した「モノ」として存在</td>
+<td>細胞の活動そのものが産生・分解を決定</td>
+</tr>
+</tbody>
+</table>
+
+<div class="comparison-grid">
+<div class="comp-card amber">
+<h4>HA注射がしていること</h4>
+<ul>
+<li><strong>外来の架橋HAを真皮に「置く」</strong></li>
+<li>体積補填(輪郭形成、シワの溝埋め)</li>
+<li>半減期6〜24ヶ月で徐々に代謝される</li>
+<li>細胞の活動とは関係ない(モノとして存在するだけ)</li>
+<li>HAS2は刺激されない、むしろ外来HAで満たされることで自家合成が一時的に抑制される可能性すらある</li>
+<li>組織リモデリングは起きない</li>
+</ul>
+</div>
+<div class="comp-card teal">
+<h4>鍼がしていること</h4>
+<ul>
+<li><strong>細胞(fasciacyte、線維芽細胞)を刺激して、自家HA合成・ECM再編成を促す</strong></li>
+<li>体積補填はほぼできない(深いシワの溝を埋める力はない)</li>
+<li>効果発現はゆっくり(数週間〜数ヶ月で肌質改善)</li>
+<li>細胞の活動そのものに介入</li>
+<li>HAS2活性化、コラーゲン産生促進、densification分散</li>
+<li>組織リモデリングが起きる</li>
+</ul>
+</div>
+</div>
+
+<div class="key-line">
+HA注射 = 「HAを外から足す」<br>
+鍼治療 = 「細胞にHAを作らせる」
+</div>
+
+<h3>だから併用ができる</h3>
+
+<p>別のレイヤーで働いているから、<strong>競合ではなく補完関係</strong>として設計できる。</p>
+
+<ul>
+<li><strong>HA注射</strong>:今すぐの体積補填(深いシワの溝、輪郭の凹み)</li>
+<li><strong>鍼治療</strong>:長期的な自家合成能力の底上げ(肌質全体、真皮の物性)</li>
+</ul>
+
+<p>現場でよく運用されている「深いシワはHA注入、たるみ・肌質は美容鍼」という分担は、分子レベルで見ると極めて合理的な棲み分けだ。</p>
+
+<div class="callout amber">
+<div class="callout-label">併用時の注意点(既知の現場ルール)</div>
+<ul style="margin-bottom:0">
+<li>HA注入後1〜2週間は美容鍼を控える(注入直後は吸収が早まる可能性)</li>
+<li>注入部位には鍼を刺さない(被膜を破ると感染・炎症リスク)</li>
+<li>注入部位を避ければ、他部位への美容鍼は可能</li>
+</ul>
+</div>
+</section>
+
+<section id="framework">
+<h2 class="section-title">臨床に使える統合フレームワーク</h2>
+<p class="section-lead">3層の知識を1枚のフレームに統合すると、臨床判断と患者説明の両方で使える地図になる。</p>
+
+<h3>3層統合マップ</h3>
+
+<figure>
+<div class="figure-card">
+<svg viewBox="0 0 680 520" role="img">
+<title>HA動態と鍼治療の統合マップ</title>
+
+<rect x="40" y="30" width="600" height="130" rx="10" fill="var(--accent-blue-bg)" stroke="var(--accent-blue)" stroke-width="0.5"/>
+<text x="60" y="54" style="font-size:14px; font-weight:500" fill="var(--accent-blue)">層1:HA分子の挙動</text>
+<text x="60" y="82" style="font-size:12px" fill="var(--accent-blue)">HMW-HA(>1500 kDa)= 長いヒモ、水を抱える、CD44結合、恒常性シグナル</text>
+<text x="60" y="104" style="font-size:12px" fill="var(--accent-blue)">LMW-HA(<5 kDa〜数百)= 短い断片、danger signal、TLR4結合、炎症シグナル</text>
+<text x="60" y="126" style="font-size:12px" fill="var(--accent-blue)">RHAMM = 細胞運動制御、両方に反応</text>
+<text x="60" y="148" style="font-size:12px; font-style:italic" fill="var(--text-secondary)">健康な組織にはHMW-HAしかない。LMW-HAの存在自体が「損傷」のサイン。</text>
+
+<rect x="40" y="180" width="600" height="130" rx="10" fill="var(--accent-purple-bg)" stroke="var(--accent-purple)" stroke-width="0.5"/>
+<text x="60" y="204" style="font-size:14px; font-weight:500" fill="var(--accent-purple)">層2:HAが作られる</text>
+<text x="60" y="232" style="font-size:12px" fill="var(--accent-purple)">HAS2 = HMW-HAの主力、fasciacyteが強発現、正常組織のサイン</text>
+<text x="60" y="254" style="font-size:12px" fill="var(--accent-purple)">HAS3 = 短めHA、増殖・がん・胎児・創傷初期</text>
+<text x="60" y="276" style="font-size:12px" fill="var(--accent-purple)">合成場所 = 細胞膜で即時紡績、機械刺激に応答しやすい</text>
+<text x="60" y="298" style="font-size:12px; font-style:italic" fill="var(--text-secondary)">加齢真皮 = HAS2低下 + LMW-HA蓄積 = 美容鍼の標的状態</text>
+
+<rect x="40" y="330" width="600" height="170" rx="10" fill="var(--accent-teal-bg)" stroke="var(--accent-teal)" stroke-width="0.5"/>
+<text x="60" y="354" style="font-size:14px; font-weight:500" fill="var(--accent-teal)">層3:鍼の介入</text>
+<text x="60" y="380" style="font-size:12px" fill="var(--accent-teal)">(A) HAS2活性化 → 新鮮HMW-HA産生(美容鍼の主戦場)</text>
+<text x="60" y="402" style="font-size:12px" fill="var(--accent-teal)">(B) 凝集LMW-HA分散 → densification解消(慢性肩こりの主機序)</text>
+<text x="60" y="424" style="font-size:12px" fill="var(--accent-teal)">(C) 線維芽細胞活性化 → コラーゲン・ECM再編成(構造の底上げ)</text>
+<text x="60" y="450" style="font-size:12px; font-style:italic" fill="var(--text-secondary)">手技の種類で(A)(B)(C)の比率が変わる。</text>
+<text x="60" y="470" style="font-size:12px; font-style:italic" fill="var(--text-secondary)">浅刺=(A)、深刺捻転=(C)、留鍼=(B)(C)、滑らせ=(B)</text>
+<text x="60" y="490" style="font-size:12px; font-style:italic" fill="var(--text-secondary)">HA注射は(A)(B)(C)のどれにも介入しない。別のレイヤー。</text>
+</svg>
+</div>
+<figcaption>3層を統合した1枚マップ。分子から細胞、手技まで一本の糸で繋がっている構造を俯瞰できる。</figcaption>
+</figure>
+
+<h3>患者説明の例</h3>
+
+<p>この3層理解を、患者向けに噛み砕く説明例を示す。</p>
+
+<div class="callout blue">
+<div class="callout-label">患者説明の例:肩こりの方へ</div>
+<p>「肩こりの原因になっているのは、実は筋膜の滑りが悪くなっている状態です。筋膜の中には『ヒアルロン酸』という潤滑成分があるのですが、長時間の同じ姿勢や冷えで、この成分が固まってしまって滑らなくなるんです。</p>
+<p>鍼は、この固まった成分を物理的にほぐして、さらに『新しい潤滑成分を作る細胞(fasciacyte)』を刺激して、新鮮な潤滑を補充する治療です。だから即効的にもある程度楽になりますし、通っていただくと長期的に筋膜が元の柔らかさを取り戻していきます。」</p>
+</div>
+
+<div class="callout blue">
+<div class="callout-label">患者説明の例:美容鍼に興味がある方へ</div>
+<p>「お肌のハリや弾力を作っているのはヒアルロン酸とコラーゲンなのですが、これは年齢とともに作る力自体が落ちていきます。ヒアルロン酸注射は『外から足す』治療ですが、美容鍼は『ご自身の細胞に作らせる』治療です。</p>
+<p>即効性では注射のほうが分かりやすいですが、鍼は肌質全体の底上げができるので、両方を組み合わせる方もいらっしゃいます。どちらを選ぶかは、ご希望の効果の出方によります。」</p>
+</div>
+
+<h3>問診で確認すべき項目(HA注射歴がある場合)</h3>
+
+<p>過去にHA注射を受けた患者に鍼施術する際は、以下を確認する。</p>
+
+<ul>
+<li><strong>注入時期</strong>:直近1〜2週間以内なら施術を控える</li>
+<li><strong>部位</strong>:注入部位には鍼を刺さない</li>
+<li><strong>製剤名</strong>:架橋タイプか非架橋か、分子量(わかれば)、持続期間の予測</li>
+<li><strong>吸収状況</strong>:触診・問診で残留感を確認</li>
+<li><strong>施術希望部位との関係</strong>:注入部位を避けて施術可能か、範囲が制限されるか</li>
+</ul>
+
+<h3>患者タイプ別の鍼治療ポジショニング</h3>
+
+<table class="compare-table">
+<thead>
+<tr>
+<th>患者タイプ</th>
+<th>主な標的</th>
+<th>手技の重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>慢性肩こり(不動・姿勢型)</td>
+<td>densification解消</td>
+<td>深刺・留鍼、(B)(C)優位</td>
+</tr>
+<tr>
+<td>加齢による肌質低下</td>
+<td>HAS2再活性化</td>
+<td>浅刺・小刻み、(A)優位</td>
+</tr>
+<tr>
+<td>深いシワ・輪郭補正希望</td>
+<td>体積補填が必要</td>
+<td>鍼単独では限界、HA注射を推奨</td>
+</tr>
+<tr>
+<td>HA注射からの移行希望</td>
+<td>自家合成能力の底上げ</td>
+<td>(A)(C)中心、長期計画</td>
+</tr>
+<tr>
+<td>長期固定・線維化進行例</td>
+<td>不可逆変化あり</td>
+<td>鍼の効果は限定的、医療連携</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section id="caveats">
+<h2 class="section-title">科学的誠実性のために — 確定と未確定の区別</h2>
+<p class="section-lead">このモデルは論理的には整合しているが、決定的な直接証拠にはまだ完結していない部分がある。発信時にはこの区別を守ることが重要だ。</p>
+
+<h3>確定していること</h3>
+
+<ul>
+<li>線維芽細胞が機械刺激で細胞骨格再編成することは、Langevin 2006で直接証明されている</li>
+<li>fasciacyteがHAS2を発現し、HMW-HA産生を担うことはStecco 2018で示された</li>
+<li>densificationとHA動態の関係は、Stecco研究室の一連の研究で示されている</li>
+<li>HA分子量と受容体・作用の関係は、基礎研究で確立している</li>
+<li>鍼刺激でヒトのコネクティブティシュが10cm以上変形することは超音波研究で確認されている</li>
+</ul>
+
+<h3>まだ確定していないこと</h3>
+
+<ul>
+<li><strong>鍼刺激でfasciacyteのHAS2が活性化することを直接示したin vivo研究は、現時点で見つかっていない</strong></li>
+<li>鍼刺激後のHA分子量分布の経時変化の定量測定はまだ限定的</li>
+<li>手技の強弱と分子応答の用量反応曲線は、fasciacyteではまだ測られていない</li>
+<li>美容鍼の効果を分子レベルで測定した研究は少ない</li>
+</ul>
+
+<h3>発信時の推奨表現</h3>
+
+<p>このモデルは「各要素は個別に研究で裏付けられていて、論理的に繋げると整合的だが、全体を通してin vivoで実証した研究はまだ完結していない」状態だ。ブログや患者説明で使うときは以下の原則を守る。</p>
+
+<ul>
+<li>「〜と考えられる」「〜と推定される」という表現を使う</li>
+<li>「2018年に発見されたばかりの新しい細胞(fasciacyte)」というフレーズで新しさを示す</li>
+<li>「研究はまだ発展途上」という前置きを入れる</li>
+<li>「鍼がHA分子量を変えて肌を若返らせる」のような断定は避ける</li>
+</ul>
+
+<p>これを守れば、科学的に誠実な発信ができる。逆に言えば、この誠実性を保った上で語れる内容は、多くの鍼灸師がまだ知らない最新知見であり、強い差別化要因になる。</p>
+</section>
+
+<section id="refs">
+<h2 class="section-title">主要参考文献</h2>
+
+<ol class="refs">
+<li>Langevin HM et al. (2006) Subcutaneous tissue fibroblast cytoskeletal remodeling induced by acupuncture: evidence for a mechanotransduction-based mechanism. <em>J Cell Physiol</em> 207(3):767-774. PMID: 16511830</li>
+<li>Stecco C et al. (2018) The fasciacytes: A new cell devoted to fascial gliding regulation. <em>Clin Anat</em> 31(5):667-676. PMID: 29575206</li>
+<li>Stecco C et al. (2011) Hyaluronan within fascia in the etiology of myofascial pain. <em>Surg Radiol Anat</em> 33(10):891-896. PMID: 21964857</li>
+<li>Pratt RL (2021) Hyaluronan and the Fascial Frontier. <em>Int J Mol Sci</em> 22(13):6845. PMCID: PMC8269293</li>
+<li>Cowman MK et al. (2015) Viscoelastic Properties of Hyaluronan in Physiological Conditions. <em>F1000Research</em> 4:622. PMCID: PMC4648226</li>
+<li>Pavan PG, Stecco A, Stern R, Stecco C (2014) Painful Connections: Densification Versus Fibrosis of Fascia. <em>Curr Pain Headache Rep</em> 18:441-444. PMID: 25063495</li>
+<li>Tu SW et al. (2025) Fibroblasts as key cellular targets in acupuncture therapy: a mechanistic perspective. <em>Front Bioeng Biotechnol</em> 13:1662525. PMCID: PMC12568508</li>
+<li>Fede C et al. (2018) Quantification of hyaluronan in human fasciae: variations with function and anatomical site. <em>J Anat</em> 233(4):552-556. PMID: 30040133</li>
+<li>Langevin HM et al. (2004) Tissue displacements during acupuncture using ultrasound elastography techniques. <em>Ultrasound Med Biol</em> 30(9):1173-1183</li>
+<li>化学療法誘発末梢神経障害ラットモデルにおけるfasciacyte・HAS2減少研究 (2023) PMID: 37388408</li>
+</ol>
+</section>
+
+<footer>
+<p>ヒアルロン酸と鍼治療の3層学習ノート</p>
+<p>2026年4月作成 / 鍼灸師向け学習資料</p>
+</footer>
+
+</div>
+</body>
+</html>
